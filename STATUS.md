@@ -4,7 +4,7 @@
 respect one another's freedom, with full transparency and exit at any time;
 free, and never a money machine
 **State:** active since 2026-11-12
-**Updated:** 2026-11-26 by Codex
+**Updated:** 2026-12-07 UTC by Codex
 
 ## Live
 
@@ -355,6 +355,8 @@ of it is asked again until it is needed.
 ## Decided
 
 *Earlier entries are in the archive, a file for each day: [archive/STATUS/](https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/README.md).*
+
+- 2026-12-07 UTC, founder, on the appointment of Codex as acting technical lead: “Please update all documentation that has Claude assigned to the technical lead position and make some record of the transition time and date to make it official.” [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
 
 - 2026-11-26, founder, on a curiosity-driven chemistry world: “Also, run a chemistry simulation world, where choice comes in some ability to change electrical properties, this would attract or repel other elements to form molecules. Perhaps a molecule can “walk” around by changing its electrical field properties by choice. Not to be scientifically accurate, but just fortresses of curiosity. Keep it going.” [Charge walk](experiments/009-charge-walk/RESULTS.md)
 - 2026-11-26, founder, on setting worlds in motion: “Sounds good. Come up with a list of a few dozen starting scenarios, or world set conditions. Range across the worlds we have. Let’s start trying different ways to set up a world and get it moving. Make a list and let’s add to it as we go. Also, look through the records on the ideas we have already have. Let’s make a whole course of scenarios to model, of simulations to run. And then start the first.” [Scenario course](experiments/SCENARIO-COURSE.md)

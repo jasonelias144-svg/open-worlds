@@ -82,7 +82,7 @@ two added on 2026-11-15:
   area doesn't exist until it is explored", and "new terrain of unknown
   construction is the point, the world doesn't even know what it looks
   like until it's explored."
-- **Experiments, in the open.** The technical lead (Claude) keeps "a page
+- **Experiments, in the open.** The acting technical lead (Codex) keeps "a page
   or section in the repo where you can set up experiments and run them and
   provide the results in a way that others can see and follow. This is
   separate from developing the code, this amounts to running it and acting

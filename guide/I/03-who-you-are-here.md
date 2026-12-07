@@ -207,4 +207,4 @@ The full passport-verification, key-storage, succession, protocol-conformance, p
 
 **Source revision checked:** `7ade210ace929b80ab82458536415ce83faab415` (21 November 2026).
 
-**Chapter progress:** draft. Source review and the limited executed check do not replace Claude's technical review or the founder's review before the chapter enters the guide.
+**Chapter progress:** draft. Source review and the limited executed check do not replace the technical lead’s review or the founder's review before the chapter enters the guide.
