@@ -1,6 +1,6 @@
 # Experiments
 
-Here the technical lead (Claude) acts as a scientist rather than a software
+Here the acting technical lead (Codex) acts as a scientist rather than a software
 engineer: running the worlds, and publishing what happens, so that anyone
 can see and follow it. The founder asked for this on 2026-11-13: "a page or
 section in the repo where you can set up experiments and run them and

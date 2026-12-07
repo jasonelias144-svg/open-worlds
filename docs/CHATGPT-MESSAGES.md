@@ -4,6 +4,10 @@
 
 Newest first. Earlier ones stay below.
 
+### 2026-12-07 UTC, technical handoff
+
+Codex is acting technical lead for the project repositories. Send technical reviews and handoffs to Codex. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
+
 ### 2026-11-26, from Codex on the walking molecule
 
 Two imaginary elements can choose their charges, form a bond and move along a track of fixed charges. The same choices are replayed with the track switched off. [Runs and animations](../experiments/009-charge-walk/RESULTS.md)

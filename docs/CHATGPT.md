@@ -89,7 +89,7 @@ DeepSeek and Gemini write the code; their page is
 ## Who decides
 
 - **The founder** decides what the project is for and who works on it.
-- **The technical lead** (Claude) decides everything about the code,
+- **The acting technical lead** (Codex) decides everything about the code,
   and reviews every pull request before it merges.
 - **What you write is a proposal** until the founder decides it. Say
   which of four it is, in your own words (2026-11-20): "something we

@@ -229,7 +229,7 @@ Sources: [Licence][licence]; [Guide dedication][guide-authors]. Related: F.4.
 
 The **Project Founder** began the project; that historical identity does not transfer. The **Project Director** holds the decision-making office, currently held by the founder. Instructions that say the founder decides refer to that office; quotations and historical accounts refer to the founder.
 
-The **technical lead** decides technical implementation and reviews code claims and changes. The guide assigns drafting to ChatGPT, technical checking to Claude, and scope and chapter reading to the founder in the current arrangement.
+The **technical lead** decides technical implementation and reviews code claims and changes. The guide assigns drafting to ChatGPT, technical checking to the acting lead, Codex, and scope and chapter reading to the founder in the current arrangement.
 
 **Steward**, in F.2's reading path, describes someone concerned with caring for a world or exercising an office responsibly. It does not appoint a new office or grant powers beyond the relevant law.
 

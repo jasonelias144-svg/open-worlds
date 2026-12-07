@@ -157,7 +157,7 @@ Ideas and questions are welcome without prior permission: the contribution page 
 
 For the organization of the work, use planned **VIII.1, Who decides**, **VIII.2, The collaborators**, and **VIII.5, Sessions, reviews and the record of decisions**. **VIII.4, The course**, explains development order. **VIII.9, Contributing**, is the general entry point; **VIII.8, Security**, directs security reports to their appropriate procedure.
 
-The existing route for these ChatGPT drafts is through the founder as files for Claude's review. The public contribution instructions describe other contributors' routes. Submitting a proposal does not itself make it a project decision.
+The existing route for these ChatGPT drafts is through the founder as files for the technical lead’s review. The public contribution instructions describe other contributors' routes. Submitting a proposal does not itself make it a project decision.
 
 Sources: [File index](https://github.com/jasonelias144-svg/open-worlds/blob/7ade210ace929b80ab82458536415ce83faab415/docs/FILES.md), [Contributing](https://github.com/jasonelias144-svg/open-worlds/blob/7ade210ace929b80ab82458536415ce83faab415/CONTRIBUTING.md), [Security-report procedure](https://github.com/jasonelias144-svg/open-worlds/blob/7ade210ace929b80ab82458536415ce83faab415/SECURITY.md), [Repository working rules](https://github.com/jasonelias144-svg/open-worlds/blob/7ade210ace929b80ab82458536415ce83faab415/AGENTS.md), [Collaborator page](https://github.com/jasonelias144-svg/open-worlds/blob/7ade210ace929b80ab82458536415ce83faab415/docs/COLLABORATING.md), and [ChatGPT's handoff route](https://github.com/jasonelias144-svg/open-worlds/blob/7ade210ace929b80ab82458536415ce83faab415/docs/CHATGPT.md#sending-something).
 

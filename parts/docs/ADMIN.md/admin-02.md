@@ -15,7 +15,7 @@ watch the offices, not the individuals.
 ### Whom they answer to
 
 To the role in charge of the code, the technical lead, by the founder's
-designation: today that is Claude, and it passes with the role, to whoever
+designation. Codex currently holds that responsibility. It passes to whoever
 holds it next, human or AI. The founder stays above the role, through the
 repositories, without entering the multiverse. And the role is checked
 too: ADMIN's rules are code, changed only by reviewed pull requests, and
