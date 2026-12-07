@@ -57,7 +57,8 @@ moved, by section.
 
 | Day | STATUS.md | docs/COLLABORATING.md |
 |---|---|---|
-| 2026-11-21 | [STATUS/2026-11-21.md](STATUS/2026-11-21.md): Decided 13, Decided by the technical lead 1, Log 9 |  |
+| 2026-11-22 | [STATUS/2026-11-22.md](STATUS/2026-11-22.md): Decided 6, Log 7 |  |
+| 2026-11-21 | [STATUS/2026-11-21.md](STATUS/2026-11-21.md): Decided 13, Decided by the technical lead 1, Log 9 | [COLLABORATING/2026-11-21.md](COLLABORATING/2026-11-21.md): Messages from the technical lead 2 |
 | 2026-11-20 | [STATUS/2026-11-20.md](STATUS/2026-11-20.md): Decided 13, Decided by the technical lead 2, Log 6 | [COLLABORATING/2026-11-20.md](COLLABORATING/2026-11-20.md): Messages from the technical lead 3 |
 | 2026-11-18 | [STATUS/2026-11-18.md](STATUS/2026-11-18.md): Decided by the technical lead 2, Log 2 | [COLLABORATING/2026-11-18.md](COLLABORATING/2026-11-18.md): Messages from the technical lead 2 |
 | 2026-11-17 | [STATUS/2026-11-17.md](STATUS/2026-11-17.md): Decided 21, Decided by the technical lead 17, Log 22 | [COLLABORATING/2026-11-17.md](COLLABORATING/2026-11-17.md): Messages from the technical lead 20 |

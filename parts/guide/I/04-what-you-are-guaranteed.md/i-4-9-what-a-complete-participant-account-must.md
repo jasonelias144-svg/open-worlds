@@ -41,6 +41,6 @@ They cover the stated kernel exit, speech, information-field, and malformed-acti
 
 **Source revision checked:** `7ade210ace929b80ab82458536415ce83faab415` (21 November 2026).
 
-**Chapter progress:** draft. The chapter remains subject to Claude's technical review and the founder's review before entering the guide.
+**Chapter progress:** draft. The chapter remains subject to the technical lead’s review and the founder's review before entering the guide.
 
 > End of `guide/I/04-what-you-are-guaranteed.md`.
