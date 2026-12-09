@@ -6,22 +6,6 @@
 > After this part: nothing; this is the last part.
 > Made by docs/parts.py from the file. To change it, change the file.
 
-**Research**, the look-first pages behind each step, the script one of them ran, and DeepSeek's schema beside the project's (11):
-
-```text
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/docs/research/ADMIN-MIND.md
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/docs/research/CHAT-SCHEMA.md
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/docs/research/FORMATS.md
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/docs/research/GAMES-AND-WORLDS.md
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/docs/research/KEEPER-MIND.md
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/docs/research/KEYS.md
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/docs/research/OVERSIGHT.md
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/docs/research/PERSONS.md
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/docs/research/REDACTION.md
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/docs/research/WASM.md
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/docs/research/jcs_compare.py
-```
-
 **Keys, schemas and test vectors**, the project's public keys, the records' schemas, and the vectors code in any language checks itself against (22):
 
 ```text
@@ -114,6 +98,20 @@ https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/acts.
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/acts_vectors.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/apart.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/apart_vectors.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/README.md
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_desk.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_export.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_library.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_music.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_worlds.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_writing.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/desk.html
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/make_demo_shelf.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/test_composition_library.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/test_music.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/test_studio.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/test_writing.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/verify_history_library.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/core.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/redact.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/redact_vectors.py
