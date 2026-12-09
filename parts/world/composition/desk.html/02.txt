@@ -1,0 +1,122 @@
+Part of `world/composition/desk.html` in open-worlds, which is kept cut into parts
+for readers who are shown only the start of a long page.
+This part holds: piece 2.
+Every part, in order: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/INDEX.md
+Before this part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/world/composition/desk.html/01.txt
+After this part: nothing; this is the last part.
+Made by docs/parts.py from the file. To change it, change the file.
+------------------------------------------------------------------------
+  const token=(rest?'R':$('pitch').value+$('octave').value)+'/'+$('duration').value+$('dot').value;
+  if(!parseTone(token))throw Error('Choose a pitch between C3 and C6.');
+  if(beats(bars[focusBar])+parseTone(token).beats>4)throw Error('That note does not fit. Choose a shorter duration or select a different bar.');
+  bars[focusBar].push(token);
+  if(beats(bars[focusBar])===4&&focusBar<3)focusBar++;
+  editBody(bars.map(b=>b.join(' ')).join(' | '));
+  say('');
+}
+function stopAudio(){if(audio){const a=audio;audio=null;a.close().catch(()=>{});}$('stop').hidden=true;}
+async function play(){
+  stopAudio();const bars=barParts(),tones=bars.map(b=>b.map(parseTone));
+  if(tones.length!==4||tones.some(ts=>ts.some(t=>!t)||ts.reduce((s,t)=>s+t.beats,0)!==4))throw Error('Complete four bars with four beats each before playback.');
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)throw Error('Audio preview is unavailable in this browser. The saved MIDI file can be played in a music app.');
+  const ctx=new AC();audio=ctx;await ctx.resume();let at=ctx.currentTime+0.04;
+  for(const b of tones)for(const t of b){
+    const dur=t.beats*60/96;
+    if(!t.rest){
+      const osc=ctx.createOscillator(),gain=ctx.createGain();
+      osc.type='sine';osc.frequency.value=440*Math.pow(2,(t.midi-69)/12);
+      gain.gain.setValueAtTime(.001,at);gain.gain.linearRampToValueAtTime(.1,at+.012);gain.gain.exponentialRampToValueAtTime(.001,at+dur*.96);
+      osc.connect(gain);gain.connect(ctx.destination);osc.start(at);osc.stop(at+dur);
+    }
+    at+=dur;
+  }
+  $('stop').hidden=false;setTimeout(()=>{if(audio===ctx)stopAudio();},Math.ceil((at-ctx.currentTime+.1)*1000));
+}
+async function libraryList(reset=false,offset=0){
+  if(reset)listState={prior:[],offset:0,next:null};
+  const key=++resultSerial,q=$('search').value.trim();
+  const args=q?{q,offset}:{route:$('route').value,offset};
+  const data=await api('library',args);if(key!==resultSerial)return;
+  listState.offset=offset;listState.next=data.next_offset;
+  const view=$('results');view.replaceChildren();
+  for(const item of data.items){
+    const btn=node('button');btn.type='button';btn.append(node('span',item.title));if(item.snippet)btn.append(node('small',item.snippet));
+    btn.onclick=()=>run(()=>readDoc(item,0,true));view.append(btn);
+  }
+  if(!data.items.length)view.append(node('p','No records match this search.','hint'));
+  $('prev-results').disabled=!listState.prior.length;$('more-results').disabled=data.next_offset==null;
+}
+async function readDoc(item,offset,fresh=false){
+  const key=++readSerial,data=await api('read',{id:item.id,offset});if(key!==readSerial)return;
+  if(fresh||!readState)readState={item,prior:[]};
+  readState.offset=offset;readState.next=data.next_offset;
+  $('reader').hidden=false;$('read-title').textContent=data.title;
+  $('read-text').textContent=data.text;
+  $('read-message').textContent=data.next_offset==null?(offset===0?'Complete text':'Final page'):'Page '+(readState.prior.length+1);
+  $('read-file').href=apiURL('library-file',{id:item.id,original:0});
+  $('read-original').hidden=!(data.has_original||item.has_original);
+  if(!$('read-original').hidden)$('read-original').href=apiURL('library-file',{id:item.id,original:1});
+  $('prev-page').disabled=!readState.prior.length;$('next-page').disabled=data.next_offset==null;
+  if(matchMedia('(max-width:730px)').matches){$('library-shelf').open=false;$('read-title').scrollIntoView({block:'start'});}
+  say('');
+}
+function setup(){
+  document.querySelectorAll('[data-room]').forEach(b=>b.onclick=()=>run(()=>openRoom(b.dataset.room)));
+  $('challenge').onchange=setChallenge;
+  $('new-form').onsubmit=e=>{e.preventDefault();if(writing)return;const title=$('project-title').value.trim();
+    if(!title){say('Enter a title for this project.',true);return;}keepDraft();
+    run(()=>mutate('create',{kind:room,challenge_id:$('challenge').value,title},'Project created.'))};
+  on('refresh-projects',()=>loadProjects(serial));
+  on('refresh-work',()=>openWork(work.id,false));
+  $('body-input').addEventListener('input',()=>editBody($('body-input').value));
+  on('rebase',async()=>{const d=drafts.get(work.id);if(!d)return;d.base=work.revision;$('conflict').hidden=true;$('save-contribution').disabled=false;say('Draft now uses revision '+work.revision+' as its base.');});
+  on('use-starter',async()=>{if($('body-input').value.replace(/[|\s]/g,''))throw Error('Clear the editor before inserting a starter.');
+    const ex=catalog[room].find(x=>x.id===work.challenge_id);if(ex?.starter)editBody(ex.starter);});
+  on('save-contribution',async()=>{
+    if(!work||writing)return;
+    if(!work.contributions || !$('body-input').value.trim())throw Error('Write a contribution before saving.');
+    const d=drafts.get(work.id);
+    if(d.base!==work.revision)throw Error('Review the current revision before saving.');
+    return mutate('append',{id:work.id,body:$('body-input').value,expected_revision:d.base},'Contribution saved.');
+  });
+  on('finish',async()=>{
+    if(!work||writing)return;
+    const d=drafts.get(work.id);
+    if(d?.edited)throw Error('Save your current edits before finishing this exercise.');
+    return mutate('finish',{id:work.id,expected_revision:work.revision},'Exercise complete. The files are ready to download.');
+  });
+  on('test-code',async()=>{
+    const id=work.id,body=$('body-input').value,result=await api('code-test',{}, {id,body});
+    if(work?.id===id&&$('body-input').value===body)say(result.ok?'Exercise checks passed for this draft. Save it to keep this version.':result.error||'The draft did not pass the exercise checks.',!result.ok);
+  });
+  on('run-function',async()=>{
+    const name=$('function-name').value.trim(),input=$('arguments').value.trim();
+    const args=input?input.split(',').map(s=>{if(!/^-?\d+$/.test(s.trim()))throw Error('Enter integer arguments separated by commas.');return Number(s.trim());}):[];
+    const id=work.id,body=$('body-input').value;
+    const result=await api('code-run',{}, {id,body,name,args});
+    if(work?.id===id&&$('body-input').value===body){$('function-result').textContent='Result: '+String(result.value);say('');}
+  });
+  on('show-score',async()=>{
+    const image=$('full-score');
+    if(!image.hidden){image.hidden=true;return;}
+    image.onerror=()=>{image.hidden=true;say('The saved staff could not be loaded.',true);};
+    image.src=apiURL('preview',{id:work.id,revision:work.revision});image.hidden=false;
+  });
+  on('add-note',async()=>insertTone(false));on('add-rest',async()=>insertTone(true));
+  on('remove-note',async()=>{if(writing)return;const bars=barParts();if(!bars[focusBar]?.length)return;bars[focusBar].pop();editBody(bars.map(b=>b.join(' ')).join(' | '));});
+  on('play',play);on('stop',async()=>stopAudio());
+  $('search-form').onsubmit=e=>{e.preventDefault();run(()=>libraryList(true));};
+  $('route').onchange=()=>{$('search').value='';run(()=>libraryList(true));};
+  on('more-results',async()=>{if(listState.next==null)return;listState.prior.push(listState.offset);await libraryList(false,listState.next);});
+  on('prev-results',async()=>{if(listState.prior.length)await libraryList(false,listState.prior.pop());});
+  on('next-page',async()=>{if(readState?.next==null)return;readState.prior.push(readState.offset);await readDoc(readState.item,readState.next);});
+  on('prev-page',async()=>{if(readState?.prior.length)await readDoc(readState.item,readState.prior.pop());});
+  syncShelf();
+}
+setup();
+run(async()=>{catalog=await api('catalog');await openRoom('music');});
+</script>
+</body></html>
+
+------------------------------------------------------------------------
+End of `world/composition/desk.html`.

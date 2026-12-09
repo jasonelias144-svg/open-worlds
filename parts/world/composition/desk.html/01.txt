@@ -1,0 +1,373 @@
+Part of `world/composition/desk.html` in open-worlds, which is kept cut into parts
+for readers who are shown only the start of a long page.
+This part holds: piece 1.
+Every part, in order: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/INDEX.md
+Before this part: nothing; this is the first part.
+After this part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/world/composition/desk.html/02.txt
+Made by docs/parts.py from the file. To change it, change the file.
+------------------------------------------------------------------------
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f6f4ed">
+<title>Composition Worlds · Wayfarer Commons</title>
+<style>
+:root{--page:#f6f4ed;--paper:#fffdf7;--ink:#203b32;--quiet:#54665c;--line:#c8cbbb;--faint:#e6e7dc;--tint:#e4ebe1;--accent:#973c2c;--dark:#183e31;--body:Inter,"Segoe UI",system-ui,sans-serif;--display:Spectral,Georgia,serif;--mono:"IBM Plex Mono",Consolas,monospace;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 var(--body)}
+header{border-bottom:1px solid var(--line)}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,56px)}
+.top{display:flex;justify-content:space-between;align-items:center;margin:0;padding-block:13px;border-bottom:1px solid var(--faint);color:var(--quiet);font-size:.81rem;font-weight:620;letter-spacing:.025em}
+.brand{display:flex;align-items:center;gap:9px}.brand svg{width:25px;height:25px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.12}
+h1{font-size:clamp(2.4rem,6vw,4.6rem);letter-spacing:-.055em;margin:21px 0 17px}
+h2{font-size:clamp(1.75rem,3vw,2.55rem);letter-spacing:-.037em}
+h3{font-size:1.25rem;letter-spacing:-.02em}
+nav{display:flex;gap:clamp(5px,2vw,27px);flex-wrap:wrap}
+button,input,select,textarea{font:inherit;color:inherit}
+button,a.download{border:1px solid var(--line);border-radius:5px;background:var(--paper);padding:.52rem .85rem;cursor:pointer;text-decoration:none;font-weight:610;font-size:.88rem;display:inline-flex;gap:.4em;align-items:center;justify-content:center;min-height:40px;line-height:1.25}
+button:hover,a.download:hover{border-color:var(--dark);background:var(--tint)}
+button:disabled{opacity:.5;cursor:default}
+button.primary{background:var(--dark);color:#fff;border-color:var(--dark)}
+button.primary:hover{background:#245540}
+nav button{border:0;border-bottom:3px solid transparent;border-radius:0;background:transparent;min-height:47px;padding:.5rem .4rem .7rem;color:var(--quiet);font-size:.98rem}
+nav button[aria-current="page"]{border-bottom-color:var(--accent);color:var(--ink)}
+nav button:hover{border-bottom-color:var(--ink);background:transparent}
+:focus-visible{outline:3px solid #23664e;outline-offset:2px}
+main{padding-block:24px 48px}
+#notice{margin-bottom:12px;color:var(--quiet);overflow-wrap:anywhere}
+#notice:empty{display:none}#notice.error,.warning{color:var(--accent)}
+.layout{display:grid;grid-template-columns:minmax(225px,.72fr) minmax(0,2fr);gap:clamp(20px,3.5vw,50px);align-items:start}
+aside{border-right:1px solid var(--line);padding-right:clamp(14px,2.5vw,32px)}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:clamp(15px,2.3vw,30px);min-width:0}
+.panel+.panel{margin-top:20px}
+.railsection{padding:0 0 20px}.railsection+.railsection{border-top:1px solid var(--line);padding-top:17px}
+label,.label{display:block;font-size:.82rem;font-weight:660;margin-bottom:4px}
+input,select,textarea{width:100%;border:1px solid var(--line);border-radius:4px;background:var(--paper);padding:.5rem .65rem}
+textarea{resize:vertical;display:block;line-height:1.5;min-height:110px}
+textarea.code,textarea.music,#document-text{font-family:var(--mono);font-size:.93rem}
+textarea.code,textarea.text{min-height:200px;tab-size:4}
+.field{margin-top:11px}
+.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.list{display:grid;gap:5px;margin-top:12px;max-height:370px;overflow-y:auto}
+.list button{width:100%;text-align:left;justify-content:flex-start;align-items:flex-start;flex-direction:column;gap:2px;overflow-wrap:anywhere}
+.list button.selected{background:var(--tint);border-color:#708473}
+small,.hint,.meta{color:var(--quiet);font-size:.82rem;line-height:1.45}
+.hint{margin-top:5px}.meta{margin:3px 0 10px}
+#challenge-brief{font-size:.87rem;color:var(--quiet);margin:7px 0}
+#project-meta{margin-top:7px}
+.workline{border-top:1px solid var(--faint);margin-top:18px;padding-top:16px}
+.desk-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.room-name{color:var(--accent);font-weight:650;font-size:.82rem;margin-bottom:5px}
+.turn{border-top:1px solid var(--faint);padding:8px 0}
+details>summary{cursor:pointer}
+summary small{margin-left:5px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-family:var(--mono);font-size:.84rem;line-height:1.5}
+.turn pre{margin:7px 0}
+.toolbar{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap;margin:9px 0}
+.toolbar label{margin-bottom:3px}.toolbar select{font-size:.88rem;min-height:40px}
+.toolbar>div{min-width:66px}
+.staff{margin:8px 0}
+.staff-bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);border-radius:5px;overflow:hidden;background:var(--paper)}
+.staff-bar{display:block;border:0;border-radius:0;border-left:2px solid transparent;width:100%;background:transparent;padding:3px 7px 0;text-align:left;min-height:65px}
+.staff-bar[aria-pressed=true]{background:#eef1e7;border-left-color:var(--accent)}
+.staff-bar svg{display:block;width:100%;height:auto;max-height:80px;min-height:47px}
+.staff-bar .bar-label{display:block;color:var(--quiet);font:610 .69rem var(--body)}
+input[type=search]{appearance:none}a{color:#285940}
+[hidden]{display:none!important}
+.document-text{white-space:pre-wrap;overflow-wrap:anywhere;font-family:var(--display);font-size:1.08rem;line-height:1.65;margin-top:14px}
+#full-score{width:100%;max-height:65vh;object-fit:contain;object-position:left top;display:block;border:1px solid var(--line);border-radius:4px;margin-top:12px;background:white}
+#example{display:block;margin-top:6px}
+.paging{display:flex;gap:8px;margin-top:9px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:730px){main{padding-top:14px}.layout{display:flex;flex-direction:column;gap:15px}.layout>*{width:100%}aside{border:none;padding:0}aside>details{padding:10px 13px;border:1px solid var(--line);border-radius:6px}aside>details>summary{font-weight:650}.railsection:first-of-type{padding-top:12px}.list{max-height:190px}.staff-bar{padding-inline:4px}h1{margin-top:13px;margin-bottom:8px}.top{padding-block:8px}nav{gap:5px}.panel{padding:14px}.toolbar{gap:5px}.toolbar>div{min-width:52px}}
+@media(min-width:731px){aside>details>summary{display:none}}
+@media(max-width:370px){.wrap{padding-inline:11px}nav button{font-size:.88rem}.staff-bars{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="top"><div class="brand"><svg aria-hidden="true" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="14" cy="14" r="12"/><path d="M3 17l7-9 6 9 4-6 5 6M7 22h14"/></svg>Wayfarer Commons</div><span>Shared workshop</span></div>
+<h1>Composition Worlds</h1>
+<nav aria-label="Composition rooms"><button type="button" data-room="music" aria-current="page">Music</button><button type="button" data-room="text">Writing</button><button type="button" data-room="code">Code</button><button type="button" data-room="library">Project library</button></nav>
+</div></header>
+<main class="wrap">
+<p id="notice" role="status" aria-live="polite"></p>
+<section id="work-layout" class="layout">
+<aside><details id="work-shelf" open><summary>Projects and exercises</summary>
+<div class="railsection"><h3>Start a project</h3>
+<form id="new-form"><div class="field"><label for="challenge">Exercise</label><select id="challenge" required></select></div><p id="challenge-brief"></p>
+<div class="field"><label for="project-title">Project title</label><input maxlength="100" id="project-title" autocomplete="off" required></div><div class="actions"><button class="primary" id="create">Create project</button></div></form></div>
+<div class="railsection"><h3>Room projects</h3><div id="project-list" class="list"></div><div class="actions"><button type="button" id="refresh-projects">Refresh list</button></div></div>
+</details></aside>
+<div class="panel">
+<div id="empty"><p class="room-name" id="empty-room"></p><h2>Choose an exercise</h2><p class="hint">Start a project or open a shared work to continue composing.</p></div>
+<div id="work" hidden>
+<div class="desk-head"><div><p class="room-name" id="room-name"></p><h2 id="work-title"></h2></div><button type="button" id="refresh-work">Read latest</button></div>
+<p id="project-meta" class="meta"></p><p id="work-brief"></p><p class="hint" id="work-rules"></p><details id="case-list" hidden><summary class="hint">Exercise test cases</summary><pre id="cases"></pre></details>
+<section id="entry" class="workline">
+<h3 id="editor-title">Next contribution</h3><div id="music-controls" hidden>
+<div id="staff" class="staff"><div class="staff-bars" id="bars" role="group" aria-label="Select a bar to edit"></div></div>
+<div class="toolbar"><div><label for="pitch">Pitch</label><select id="pitch"></select></div><div><label for="octave">Octave</label><select id="octave"></select></div><div><label for="duration">Duration</label><select id="duration"><option value="1">Whole</option><option value="2">Half</option><option value="4" selected>Quarter</option><option value="8">Eighth</option><option value="16">Sixteenth</option></select></div><div><label for="dot">Dot</label><select id="dot"><option value="">None</option><option value=".">Dotted</option></select></div><button id="add-note" type="button">Add note</button><button id="add-rest" type="button">Add rest</button><button id="remove-note" type="button">Undo last in bar</button></div>
+<p id="staff-status" class="hint"></p></div>
+<div class="field"><label for="body-input" id="body-label">Contribution</label><textarea id="body-input" spellcheck="false"></textarea><p id="body-hint" class="hint"></p></div>
+<div id="conflict" hidden><p class="hint warning">Another contribution was saved. Compare your draft with the latest saved contribution below.</p><button id="rebase" type="button">Use the latest revision as my base</button></div><details id="starter-info" hidden><summary class="hint">Exercise starter</summary><pre id="example"></pre><button type="button" id="use-starter">Use starter in empty editor</button></details>
+<div class="actions"><button class="primary" id="save-contribution" type="button">Save contribution</button><button hidden id="test-code" type="button">Test code</button><button hidden id="play" type="button">Play four bars</button><button hidden id="stop" type="button">Stop playback</button></div>
+<details id="code-lab" class="workline" hidden><summary>Try a function with your own inputs</summary><div class="field"><label for="function-name">Function name</label><input id="function-name" autocomplete="off" spellcheck="false"></div><div class="field"><label for="arguments">Integer arguments, separated by commas</label><input id="arguments" placeholder="3, 7" autocomplete="off" spellcheck="false"></div><div class="actions"><button id="run-function" type="button">Run in sandbox</button><output id="function-result" role="status"></output></div></details>
+</section>
+<section class="workline"><h3>Files</h3><div class="actions" id="files"></div><div class="actions"><button id="finish" type="button">Check and finish exercise</button><button id="show-score" type="button" hidden>View full score</button></div><img id="full-score" alt="Staff notation for the saved composition" hidden></section>
+<section class="workline"><h3>Saved contributions</h3><div id="history"></div></section>
+</div></div>
+</section>
+<section class="layout" id="library-layout" hidden>
+<aside><details id="library-shelf" open><summary>Find a record</summary><div class="railsection"><h3>Project history</h3><form id="search-form">
+<div class="field"><label for="search">Search records</label><input type="search" id="search" autocomplete="off"></div>
+<div class="field"><label for="route">Browse order</label><select id="route"><option value="guided">Guided route</option><option value="chronology">Chronological timeline</option><option value="notes">Notes from Jason</option></select></div>
+<div class="actions"><button class="primary" id="find">Find records</button></div></form>
+<div id="results" class="list"></div><div class="paging"><button id="prev-results" type="button">Previous results</button><button id="more-results" type="button">Next results</button></div></div></details></aside>
+<article class="panel" aria-label="Library reader"><p class="room-name">Project history channel</p><h2 id="read-title">Library reader</h2><p id="read-message" class="hint">Choose a record to read it here.</p><div id="reader" hidden><div class="document-text" id="read-text"></div>
+<div class="actions"><button id="prev-page" type="button">Previous page</button><button id="next-page" type="button">Next page</button><a id="read-file" class="download" download>Download full text</a><a id="read-original" class="download" download hidden>Download original</a></div></div></article>
+</section>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const node = (tag, value, cls) => {
+  const e = document.createElement(tag);
+  if (value !== undefined) e.textContent = value;
+  if (cls) e.className = cls;
+  return e;
+};
+const rooms = {music:'Music room', text:'Writing room', code:'Code workshop', library:'Project library'};
+const drafts = new Map(), selected = {}, titles = {}, challengeChoices = {};
+let room='music', catalog={}, projects=[], work=null, focusBar=0, serial=0, writing=false;
+let resultSerial=0, readSerial=0, listState={prior:[],offset:0,next:null}, readState=null;
+let audio=null;
+const svgNS='http://www.w3.org/2000/svg';
+const say=(s,bad=false)=>{ $('notice').textContent=s; $('notice').classList.toggle('error',bad); };
+const apiURL=(route, params={})=>{
+  const url=new URL('api/'+route,document.baseURI);
+  Object.entries(params).forEach(([k,v])=>{if(v!==null && v!==undefined)url.searchParams.set(k,String(v));});
+  return url;
+};
+async function api(route, params={}, data) {
+  const res=await fetch(apiURL(route,params), data===undefined?{cache:'no-store'}:{
+    method:'POST', credentials:'same-origin', headers:{'Content-Type':'application/json','X-Composition-Request':'1'}, body:JSON.stringify(data)
+  });
+  let value;
+  try{value=await res.json();}catch{throw Error('The server did not return a readable response (' + res.status + ').');}
+  if(!res.ok){const err=Error(value.error || 'Request failed ('+res.status+').');err.status=res.status;throw err;}
+  return value;
+}
+function run(task){task().catch(e=>say(e.message||String(e),true));}
+function on(id,task){$(id).addEventListener('click',()=>run(task));}
+function clearChildren(id){$(id).replaceChildren();}
+function syncShelf() {
+  if(!matchMedia('(max-width:730px)').matches){$('work-shelf').open=true;$('library-shelf').open=true;}
+}
+matchMedia('(max-width:730px)').addEventListener('change',syncShelf);
+function keepDraft(){
+  if(work && !$('entry').hidden) {
+    const cur=$('body-input').value, prev=drafts.get(work.id);
+    drafts.set(work.id,{body:cur,base:prev?.base??work.revision,bar:focusBar,edited:prev?.edited||false});
+  }
+}
+function editBody(value) {
+  $('body-input').value=value;
+  if(work) drafts.set(work.id,{body:value,base:drafts.get(work.id)?.base??work.revision,bar:focusBar,edited:true});
+  if(room==='music') renderBars();
+}
+function showChallenges(){
+  const select=$('challenge');select.replaceChildren();
+  for(const c of catalog[room]||[]){const choice=node('option',c.title);choice.value=c.id;select.append(choice);}
+  if(challengeChoices[room])select.value=challengeChoices[room];
+  setChallenge();
+}
+function setChallenge(){
+  challengeChoices[room]=$('challenge').value;
+  const exercise=(catalog[room]||[]).find(c=>c.id===$('challenge').value);
+  $('challenge-brief').textContent=[exercise?.brief,exercise?.rules].filter(Boolean).join(' ');
+  $('create').disabled=!exercise;
+}
+function paintProjects(){
+  const el=$('project-list');el.replaceChildren();
+  for(const item of projects){
+    const btn=node('button');btn.type='button';btn.classList.toggle('selected',item.id===work?.id);
+    btn.append(node('span',item.title),node('small',item.status+' · revision '+item.revision));
+    btn.onclick=()=>run(()=>openWork(item.id,true));el.append(btn);
+  }
+  if(!projects.length)el.append(node('p','No shared projects in this room yet.','hint'));
+}
+async function loadProjects(key){
+  const kind=room, result=await api('projects',{kind});
+  if(key!==serial || room!==kind)return;
+  projects=result.projects;paintProjects();
+}
+async function openRoom(kind) {
+  if(writing)return;
+  keepDraft();stopAudio();if(room!=='library') titles[room]=$('project-title').value;
+  room=kind;work=null;const key=++serial;
+  document.querySelectorAll('nav button').forEach(b=>{if(b.dataset.room===room)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
+  $('work-layout').hidden=room==='library';$('library-layout').hidden=room!=='library';
+  say('');
+  if(room==='library'){if(!$('results').children.length)await libraryList(true);return;}
+  if(!selected[kind])$('work-shelf').open=true;
+  $('work').hidden=true;$('empty').hidden=false;$('empty-room').textContent=rooms[room];
+  $('project-title').value=titles[room]||'';projects=[];clearChildren('project-list');showChallenges();
+  await loadProjects(key);
+  if(key!==serial)return;
+  if(selected[kind] && projects.some(x=>x.id===selected[kind]))await openWork(selected[kind],false);
+  else if(!work)$('work-shelf').open=true;
+}
+function lastBody(p){return p.contributions.at(-1)?.body??'';}
+function paintWork(p){
+  work=p;selected[room]=p.id;
+  $('empty').hidden=true;$('work').hidden=false;
+  $('room-name').textContent=rooms[p.kind];$('work-title').textContent=p.title;
+  const exercise=(catalog[p.kind]||[]).find(x=>x.id===p.challenge_id);
+  $('project-meta').textContent=(exercise?.title||p.challenge_id)+' · '+p.status+' · revision '+p.revision;
+  $('work-brief').textContent=exercise?.brief||'';$('work-rules').textContent=exercise?.rules||'';
+  const examples=exercise?.examples||[];$('case-list').hidden=!examples.length;
+  $('cases').textContent=examples.map(x=>x.function+'('+x.args.join(', ')+') = '+x.expected).join('\n');
+  const editable=p.status==='draft', music=p.kind==='music', code=p.kind==='code';
+  $('entry').hidden=!editable;$('finish').hidden=!editable;
+  $('music-controls').hidden=!music;$('play').hidden=!music;$('stop').hidden=true;
+  $('show-score').hidden=!music||!p.contributions.length;
+  $('full-score').hidden=true;$('full-score').removeAttribute('src');
+  $('test-code').hidden=!code;$('code-lab').hidden=!code;$('function-result').textContent='';
+  $('function-name').value=(/\bdef\s+([a-z][a-z0-9_]*)/.exec(p.current_source||exercise?.starter||'')||[])[1]||'';
+  $('editor-title').textContent=music?'Compose four bars':code?'Edit the program':'Write the next section';
+  $('save-contribution').textContent=music?'Add four bars':code?'Save code revision':'Add section';
+  $('body-label').textContent=music?'Note notation':code?'Python source':'Section text';
+  $('body-hint').textContent=music?'Four beats per bar. Choose notes above or type C4/4 for a quarter note and R/4 for a rest. Separate bars with |. Use five or more sounding notes.':
+    code?'Edit functions by name. The shared source retains other functions. Test the draft before finishing.':'Each contribution appends a section to the shared document.';
+  $('body-input').className=p.kind;$('body-input').spellcheck=p.kind==='text';
+  const d=drafts.get(p.id);
+  const fresh=code?(p.current_source||lastBody(p)||exercise?.starter||''):music?' | | | ':'';
+  const useDraft=d?.edited===true;
+  $('body-input').value=useDraft?d.body:fresh;focusBar=useDraft?d.bar:0;
+  const base=useDraft?d.base:p.revision;
+  drafts.set(p.id,{body:$('body-input').value,base,bar:focusBar,edited:useDraft});
+  $('conflict').hidden=base===p.revision||!editable;$('save-contribution').disabled=base!==p.revision;
+  $('starter-info').hidden=!exercise?.starter||(!music&&code);
+  $('example').textContent=exercise?.starter||'';
+  if(music)renderBars();
+  const history=$('history');history.replaceChildren();
+  for(const turn of [...p.contributions].reverse()){
+    const d=node('details',undefined,'turn'), s=node('summary','Revision '+turn.revision);
+    s.append(node('small',turn.author||''));d.append(s,node('pre',turn.body));history.append(d);
+  }
+  if(!p.contributions.length)history.append(node('p','No saved contributions yet.','hint'));
+  const files=$('files');files.replaceChildren();
+  for(const f of p.files||[]){
+    const link=node('a',f.name,'download');link.download=f.name;link.href=apiURL('file',{id:p.id,name:f.name});
+    if(f.sha256)link.title='SHA-256 '+f.sha256;files.append(link);
+  }
+  if(!files.children.length)files.append(node('p','Files appear when this project has a saved contribution.','hint'));
+  paintProjects();
+}
+async function openWork(id,collapse) {
+  if(writing)return;
+  keepDraft();stopAudio();const key=++serial,p=await api('project',{id});
+  if(key!==serial)return;
+  paintWork(p);say('');
+  if(collapse && matchMedia('(max-width:730px)').matches)$('work-shelf').open=false;
+}
+function newId(){
+  if(crypto.randomUUID)return crypto.randomUUID();
+  const a=new Uint8Array(16);crypto.getRandomValues(a);
+  return Array.from(a,x=>x.toString(16).padStart(2,'0')).join('');
+}
+const attempts=new Map();
+async function mutate(op,payload,success) {
+  if(writing)return;
+  writing=true;const editor=$('body-input'), submitted=editor.value;editor.readOnly=true;
+  const sig=JSON.stringify([op,payload]),rid=attempts.get(sig)||newId();attempts.set(sig,rid);
+  try {
+    const p=await api(op,{},Object.assign({request_id:rid},payload));
+    attempts.delete(sig);
+    if(op==='append' && editor.value===submitted)drafts.delete(p.id);
+    if(op==='create'){titles[room]='';$('project-title').value='';}
+    if(op!=='create')stopAudio();
+    const i=projects.findIndex(x=>x.id===p.id);if(i<0)projects.unshift(p);else projects[i]=p;
+    paintWork(p);
+    if(matchMedia('(max-width:730px)').matches)$('work-shelf').open=false;
+    say(success);
+  }catch(e){
+    if(e.status!==undefined)attempts.delete(sig);
+    if(e.status===409 && work){keepDraft();paintWork(await api('project',{id:work.id}));}
+    throw e;
+  }finally{writing=false;editor.readOnly=false;}
+}
+const pitches=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
+for(const pitch of pitches){const o=node('option',pitch.replace('#','♯'));o.value=pitch;$('pitch').append(o);}
+for(let n=3;n<=6;n++){const o=node('option',n);o.value=n;o.selected=n===4;$('octave').append(o);}
+function barParts(){
+  const bars=$('body-input').value.trim().split('|').map(b=>b.trim().split(/\s+/).filter(Boolean));
+  if(bars.length>4&&!bars[0].length)bars.shift();
+  if(bars.length>4&&!bars.at(-1).length)bars.pop();
+  return bars;
+}
+function parseTone(tok){
+  const m=/^(R|([A-G])([#b]?)([3-6]))\/(1|2|4|8|16)(\.?)$/i.exec(tok);
+  if(!m)return null;
+  const d=Number(m[5]),dotted=Boolean(m[6]),beats=(dotted?6:4)/d;if(m[1].toUpperCase()==='R')return {d,beats,rest:true,dotted};
+  const letter=m[2].toUpperCase(), octave=Number(m[4]);
+  const midi=(octave+1)*12+[0,2,4,5,7,9,11]['CDEFGAB'.indexOf(letter)]+(m[3]==='#'?1:m[3]==='b'?-1:0);
+  if(midi<48||midi>84||7*octave+'CDEFGAB'.indexOf(letter)>42)return null;
+  return {d,beats,letter,octave,acc:m[3],midi,dotted,step:7*(octave-4)+'CDEFGAB'.indexOf(letter)-2};
+}
+function svg(tag,attrs,value){
+  const n=document.createElementNS(svgNS,tag);
+  Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,String(v)));if(value!==undefined)n.textContent=value;return n;
+}
+function renderBars(){
+  const bars=barParts(),host=$('bars');host.replaceChildren();
+  for(let i=0;i<4;i++){
+    const tokens=bars[i]||[],tones=tokens.map(parseTone),beats=tones.reduce((s,t)=>s+(t?.beats||0),0);
+    const btn=node('button',undefined,'staff-bar');btn.type='button';
+    btn.setAttribute('aria-pressed',String(focusBar===i));btn.setAttribute('aria-label','Edit bar '+(i+1)+', '+beats+' of 4 beats');
+    btn.append(node('span','Bar '+(i+1)+' · '+beats+'/4 beats','bar-label'));
+    const art=svg('svg',{viewBox:'0 0 308 100','aria-hidden':true});
+    const line=(x1,y1,x2,y2,color='#798a7a')=>art.append(svg('line',{x1,y1,x2,y2,stroke:color,'stroke-width':1}));
+    for(let j=0;j<5;j++)line(4,33+7*j,302,33+7*j);
+    line(301,33,301,61);
+    let onset=0;
+    for(const t of tones){
+      if(!t)continue;
+      const x=14+Math.min(onset,3.96)*69;
+      if(t.rest){art.append(svg('text',{x,y:51,'font-size':15,fill:'#526355'},t.d===4?'𝄽':'r'));}else{
+        const ideal=61-3.5*t.step,y=Math.max(8,Math.min(87,ideal));
+        if(ideal===y){for(let ly=68;ly<=y;ly+=7)line(x-7,ly,x+7,ly);for(let ly=26;ly>=y;ly-=7)line(x-7,ly,x+7,ly);}
+        art.append(svg('ellipse',{cx:x,cy:y,rx:4.8,ry:3.1,fill:t.d<=2?'#fffdf7':'#254a38',stroke:'#254a38','stroke-width':1.3,transform:'rotate(-18 '+x+' '+y+')'}));
+        if(t.d!==1){
+          const downward=y<47,stemX=x+(downward?-4.3:4.3),sy=y+(downward?20:-20);
+          line(stemX,y,stemX,sy,'#254a38');
+          for(let f=0;f<(t.d===8?1:t.d===16?2:0);f++){
+            const start=sy+(downward?-4*f:4*f);line(stemX,start,stemX+4,start+(downward?-7:7),'#254a38');
+          }
+        }
+        if(t.dotted)art.append(svg('circle',{cx:x+9,cy:y-2,r:1.3,fill:'#254a38'}));
+        if(t.acc)art.append(svg('text',{x:x-11,y:y+3,'font-size':10},t.acc==='#'?'♯':'♭'));
+        if(y!==ideal)art.append(svg('text',{x,y:ideal<8?9:99,'font-size':8},t.letter+t.octave));
+      }
+      onset+=t.beats;
+    }
+    btn.append(art);btn.onclick=()=>{focusBar=i;renderBars();$('bars').children[i].focus();};host.append(btn);
+  }
+  const bad=bars.some(bar=>bar.some(t=>!parseTone(t)));
+  $('staff-status').textContent=bars.length>4?'The editor accepts four bars per contribution.':bad?'Some notation is incomplete. Edit the notation before saving.':'Treble staff · 4/4 · editing bar '+(focusBar+1)+'.';
+}
+function insertTone(rest){
+  if(writing)return;
+  const bars=barParts();if(bars.length>4||bars.some(b=>b.some(t=>!parseTone(t))))throw Error('Correct the note notation before using the staff controls.');
+  while(bars.length<4)bars.push([]);
+  const beats=b=>b.reduce((n,s)=>n+parseTone(s).beats,0);
+
+------------------------------------------------------------------------
+The next part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/world/composition/desk.html/02.txt

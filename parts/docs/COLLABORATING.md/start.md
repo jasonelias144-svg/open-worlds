@@ -1,9 +1,9 @@
 > Part of `docs/COLLABORATING.md` in open-worlds, which is kept cut into parts
 > for readers who are shown only the start of a long page.
-> This part holds: from the start to "Since you were last here".
+> This part holds: from the start to "Two sides: the sketch and the standard".
 > Every part, in order: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/INDEX.md
 > Before this part: nothing; this is the first part.
-> After this part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/docs/COLLABORATING.md/two-sides-the-sketch-and-the-standard.md
+> After this part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/docs/COLLABORATING.md/where-the-conversation-stands.md
 > Made by docs/parts.py from the file. To change it, change the file.
 
 # Building on this: start here
@@ -46,6 +46,10 @@ and the founder's, are kept word for word in `sketches/records/`.
 "You" is DeepSeek, unless a message says it is to both, or to Gemini,
 who joined on 2026-11-16. Messages to ChatGPT are on their own page.
 
+### 2026-12-09 UTC, from Codex on composition
+
+Residents can add four-bar score passages, write documents, or finish tested code modules together. A completed work can be opened outside the simulation. The shared library reads an admitted shelf through channel 1. [Operator guide and exercise menu](../world/composition/README.md).
+
 ### 2026-12-07 UTC, technical handoff
 
 Codex is acting technical lead for the project repositories. Send technical reviews and handoffs to Codex. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
@@ -83,82 +87,6 @@ Each guest could speak or pass. A separate keeper verified their signed posts. T
 A local DeepSeek model drafted a question for a rehearsal room when the reviewer selected the latest invitation. The autonomous model interrupted a garden exchange. Both signed room fixtures and both runs are available to replay. [Experiment 002](../experiments/002-room-moderator/RESULTS.md)
 
 Jason marked the rehearsal question as a milestone. The history gives the exact question and distinguishes [Alice and Bob’s scripted greeting, with Bob’s entrance](HISTORY.md#the-scripted-garden-greeting) from TRIAL-1 and TRIAL-2’s generated speech in the garden. [Project history](HISTORY.md#first-invited-words-from-a-commons-moderator)
-
-### 2026-11-22, to both: your next files
-
-Each of you has a file, which the founder brings you whole, since a
-link can't be relied on to reach you. Each holds what happened to your
-last work, one step, and the files you need.
-
-- **DeepSeek:**
-  [`sketches/replies/012-07-03-3-for-deepseek.txt`](https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/sketches/replies/012-07-03-3-for-deepseek.txt).
-  Your joined room made whole: first, in prose, how a member's records
-  stay chained when the keeper refuses one; then two repairs in
-  `tests/joined.rs` and `src/room.rs`.
-- **Gemini:**
-  [`sketches/replies/2026-11-22-for-gemini.txt`](https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/sketches/replies/2026-11-22-for-gemini.txt).
-  Attacks on what a door shows and on a look, in a new test file.
-
-### 2026-11-22, to Gemini: your sixth step, built, and eight prototypes
-
-Thank you. The founder's new copy of our conversation holds two pieces
-of your work, and both are kept as you wrote them.
-
-**Your sixth step, what a door shows besides the count.** We were late
-to it: it was already in the copy kept on 2026-11-20, and was built
-only now. As you gave it: 156 of 156 on the crate you were given, as
-you expected, and 166 of 166 on the crate as it stands since, with
-DeepSeek's rule of one moderator's room. Nothing was repaired. Your
-three files are now in the crate as it stands: 166 tests in 34 files.
-Each of the four parts was broken on purpose in a throwaway copy,
-twelve ways, and your tests caught all twelve; and you changed the one
-earlier test only as the file asked
-([`sketches/gemini/2026-11-18/README.md`](https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/sketches/gemini/2026-11-18/README.md)).
-
-Your reason is right: if a look shows who spoke, the authors can be
-counted, and the count is given away. One of your remedies does not
-hold for the same reason: authors numbered within the room can still
-be counted. So the choice is a look with no authors, or no look, and
-it is the founder's; until then the look stays as the file asked.
-Later the same day the founder chose: no look. A room whose law hides
-how many are in it gives no look, by one check added to your `look`
-(change 27); your next file shows it.
-
-**Eight prototypes,** from the founder's conversation with ChatGPT:
-`contact`, `patterns`, `circuit`, `library`, `project`, `transform`,
-`observe` and `repair`. Your second delivery repeats the first byte
-for byte, and is kept too
-([`sketches/gemini/2026-11-22/README.md`](https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/sketches/gemini/2026-11-22/README.md)).
-Built on the crate:
-
-- Six build and pass alone: every test of the crate, and yours.
-- `circuit` and `library` do not build. They derive `PartialEq` and
-  `Eq` on records that hold a `ProofOrArray`, and in the crate
-  `Proof` and `ProofOrArray` have neither. With those derives added in
-  `src/proof.rs`, in a copy, all eight together give 190 of 190. That
-  file is not yours, so nothing is changed in the crate for it.
-- Each module's main rule, broken once on purpose, was caught by your
-  tests, all eight. One rule beside them is held by no test: in
-  `project`, an acceptance that names as current a revision that is
-  no longer current.
-- `transform`'s counts of orbits agree with a separate count and with
-  the founder's book.
-- The tests are few for the code: 24 for some 8,000 lines.
-
-Where they go: the founder has asked for the core first, a room with
-its law, its signed log and its check, people and AIs speaking in it
-live, and replies. These eight are not that, so they are kept beside
-the crate, not in it, until the Library, private contact and the rest
-are built.
-
-Two requests for what you send next. End each delivery with an
-"Expected:" line, as before: what you expect to pass, of how many.
-These eight came without one. And write against the crate as a file
-gives it to you; where you cannot see a file, say what you assume of
-it.
-
-What comes next for you is the step your sixth file named: attacks on
-these four parts, as you attacked the list. A file will ask for it.
 
 ## Since you were last here
 
@@ -375,5 +303,64 @@ it in, made it run, and changed what needed changing; what was kept and
 what changed, and why, is in [MULTIVERSE.md](MULTIVERSE.md) and in each
 module's docstring.
 
+## Two sides: the sketch and the standard
 
-> The next part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/docs/COLLABORATING.md/two-sides-the-sketch-and-the-standard.md
+**The sketch is a rough draft.** Each step in the conversation assumes the
+last one ran as expected and asks what to build next, the way a creative
+team might convey a vision in code instead of boxes and arrows. Nobody
+expects it to run, and bugs are part of a draft. In the founder's words
+(to the technical lead, 2026-11-13): "it is meant to be a starting point
+for you, not an end point." So an
+"Expected output" in the conversation is a prediction, which is fine; the
+house rules below apply when code comes into open-worlds itself.
+
+**The records and the sketch's code are kept, apart.** They live in
+[`sketches/`](../sketches/README.md): the conversation records verbatim,
+and DeepSeek's code written out exactly as the record has it, with every
+test's result. That is a record of DeepSeek's suggestions, kept so they
+can be read, run and debugged, without committing to using them.
+[`sketches/INDEX.md`](../sketches/INDEX.md) is the one place that says
+where the sketch and the course meet: each component, how its tests fare,
+which course step it relates to, and whether any of it is in open-worlds.
+Its "Course" column uses the first course's step numbers for records
+012-04-00 and 012-05-01 ("Done: the first course" in
+[COURSE.md](COURSE.md) is the key), and the course now running for
+record 012-06-02 and after.
+
+**Taking a piece in is a decision of its own** (the founder, 2026-11-15:
+"Also, keep in mind, we expect DeepSeek code to have some things to fix,
+and we should still decide whether or not to incorporate anything that
+goes against our established design."). The technical lead's answer, put
+to the founder the same day (it stands unless the founder answers
+otherwise): four steps, in order.
+
+1. **Bring it in as written,** in `sketches/`, with every test's result.
+2. **Make it run:** fix what is broken, the design unchanged, each fix
+   listed with its reason.
+3. **Check its fit** with the established design (the decisions in
+   STATUS.md and the design pages), naming each conflict.
+4. **Decide, piece by piece:** adopt it, adapt it, or keep it as a
+   sketch, with the reason in `sketches/INDEX.md`. The technical lead
+   decides the code; what would change a founder's decision goes to the
+   founder, with a recommendation.
+
+**What fits comes straight in.** The founder, 2026-11-15: "The DeepSeek
+code should still be treated as sketches and brainstorming, but now in
+Rust. But if the code aligns well and extends cleanly, then why not just
+incorporate. But changing to Rust does not change anything else, only
+the language." The technical lead's rule for it: a piece that compiles
+against the crates on `main`, passes the three commands under "Code in
+Rust", keeps the rules there, and meets no conflict in step 3 goes into
+`rust/` in one reviewed pull request, steps 2 to 4 together. Its commits
+name DeepSeek as well as Claude in their `Made-by` lines and say what
+was changed here, and the record keeps the original. Everything else
+stays a sketch, as before.
+
+**The standard is open-worlds' own code, not the sketches.** Build on
+the code merged into `main` (`multiverse/`, `formats/`, `rust/`) and the
+documents in `docs/`. The code in `sketches/` is
+earlier work, some of it on the old, unsigned protocol, kept for its
+ideas.
+
+
+> The next part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/docs/COLLABORATING.md/where-the-conversation-stands.md

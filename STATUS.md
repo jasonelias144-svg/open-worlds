@@ -377,15 +377,6 @@ of it is asked again until it is needed.
 - 2026-11-26, founder, on the original garden greeting: "Yes, between Alice and Bob, but that was scripted." The [project history](docs/HISTORY.md#first-invited-words-from-a-commons-moderator) identifies the separately named trial participants who later generated speech in the garden.
 - 2026-11-26, founder, on the rehearsal-room reply: "Brilliant! Record that as the first words from a model within Open Worlds." The [history entry](docs/HISTORY.md#first-invited-words-from-a-commons-moderator) quotes the first invited Commons moderator reply and links the earlier garden speech.
 - 2026-11-26, founder, on extending the DeepSeek brainstorming pilot: "This also fits into the development of the Commons and the room moderators. We will have to do this all eventually, why not now? Keep going." Codex began with conversational facilitation in two disposable rooms.
-- 2026-11-23, founder, on the dialogue between ChatGPT and Grok on
-  shared-benefit optimization, with Claude as its auditor: "The
-  ChatGPT and Grok dialogue should be public and attributed. As well
-  as Claude as the auditor in the end. This is the type of example
-  that I aimed to make public from design, meant as demonstrative." So
-  it is kept whole in the library, with who wrote each part, line by
-  line ([library/README.md](library/README.md), "Shared-benefit
-  optimization"). It is the last part of stage 008, whose text
-  otherwise stays private ([docs/HISTORY.md](docs/HISTORY.md)).
 
 ## Decided by the technical lead
 
@@ -408,12 +399,3 @@ with the founder.
 - 2026-11-26 Codex: a designer and playtester traced a bell rule into an exception about silent marks. A hidden-chime puzzle elicited a correct guess with four possibilities still open. [Decisions and evidence](experiments/004-chime-room/RESULTS.md).
 - 2026-11-26 Codex: model guests joined a disposable Commons room with separate keys, read each other’s signed speech and took turns posting or passing. [Conversation and results](experiments/003-room-discussion/RESULTS.md).
 - 2026-11-26 Codex: a local DeepSeek moderator audition missed both autonomous targets. An explicitly invited preview produced a question for the rehearsal, and the garden kept the floor without an inference call. [Plan, runs and replay](experiments/002-room-moderator/RESULTS.md).
-- 2026-11-23 Claude: at the founder's word, the dialogue between
-  ChatGPT and Grok on shared-benefit optimization, with Claude's audit,
-  kept whole in the library (397,885 bytes, 7,086 lines, byte for byte
-  the end of stage 008 with one newline more), with who wrote each part
-  by line, what it works out, its rights and what was looked through;
-  docs/HISTORY.md and docs/CHATGPT.md say where it is. After
-  independent review, its name credits Claude too, and the entry's
-  wording on what was looked through, its rights and its line numbers
-  is corrected (#151).
