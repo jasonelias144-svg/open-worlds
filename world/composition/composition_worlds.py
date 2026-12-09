@@ -49,7 +49,8 @@ def render(kind, challenge, title, bodies, *, complete):
 
 class Studio:
     """The caller supplies authenticated author identities. Every project is shared in its room."""
-    def __init__(self, directory):
+    def __init__(self, directory, *, commit_check=None):
+        self.commit_check = commit_check
         self.root = Path(directory)
         self.root.mkdir(mode=0o700, parents=True, exist_ok=True)
         self.db = self.root / 'works.sqlite'
@@ -167,6 +168,8 @@ class Studio:
                     raise ValueError('Unknown operation.')
             if not receipt:
                 conn.execute('INSERT INTO requests VALUES(?,?,?,?)', (actor, token, signature, project_id))
+            if self.commit_check is not None:
+                self.commit_check()
         if operation == 'finish':
             self.materialize(project_id, self.exports / project_id)
         return self.project(project_id)

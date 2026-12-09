@@ -29,6 +29,17 @@ The studio commits completed artifact bytes, SHA-256 digests and the work's revi
 
 Channel 1 reads the operator-admitted project history. Choose the chronological route, guided route or Notes from Jason, or search for words within the texts. Continue paging to the end of a work and download the original where the shelf supplies one. A private edition can point every room at the same shelf without putting its records in the public source repository. To build a shelf with a different audience, first select sources for that audience.
 
+The ordinary local desk accepts edits whenever it is running. When attached to a scheduled Wayfarer edition, pass `--edition-db /path/to/edition.sqlite` to require the opening receipt and to close edits at its cutoff. The earlier four-note learning study still accepts its own explicitly offered samples. The music composition desk always asks for four complete bars per contribution.
+
+Export all finished works together for outside inspection:
+
+```sh
+python3 world/composition/composition_export.py --store /tmp/commons-studio --out /tmp/commons-finished.zip
+python3 -m zipfile -t /tmp/commons-finished.zip
+```
+
+Use a fresh output filename. The archive's manifest lists each work, revision, filename, byte count and digest. Drafts stay in the studio.
+
 For a minimal schema and a one-record working example see [the demo shelf builder](make_demo_shelf.py). For paging, integrity and original-file behavior see [the library tests](test_composition_library.py). Run the composition test suite from the repository root:
 
 ```sh

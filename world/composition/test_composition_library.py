@@ -2,6 +2,7 @@ import gzip
 import hashlib
 import json
 import tempfile
+import struct
 import unittest
 from pathlib import Path
 
@@ -64,6 +65,34 @@ class HistoryLibraryTest(unittest.TestCase):
         for offset, limit in ((-1, 2), (0, 65537), (True, 2)):
             with self.assertRaises(ValueError):
                 self.library.read("history/song", offset, limit)
+
+    def test_index_and_plain_reader_agree_and_reject_mismatch(self):
+        # Generate the edition's index layout for one small source.
+        text = self.text.lower()
+        codes = set()
+        for i in range(len(text) - 3):
+            word = text[i:i + 4]
+            if not word.isascii() or "\n" in word or "\r" in word:
+                continue
+            a, b, c, d = map(ord, word)
+            codes.add(a << 21 | b << 14 | c << 7 | d)
+        codes = sorted(codes)
+        body = b"".join(struct.pack("<I", c) for c in codes) + b"\1" * len(codes)
+        index = (b"HIST4G1\x00" + struct.pack("<II", 1, len(codes)) + self.library.inventory
+                 + hashlib.sha256(body).digest() + body)
+        queries = ("the final bar", "a shared observation", "𝄞", "impossible")
+        expected = [self.library.search(q) for q in queries]
+        (self.root / "search-index.bin").write_bytes(gzip.compress(index))
+        # Snapshot paths are immutable in production. Drop the cached absence from
+        # this temporary test that created its index in the same directory.
+        from composition_library import _word_index
+        _word_index.cache_clear()
+        self.library = self.open()
+        self.assertEqual([self.library.search(q) for q in queries], expected)
+        (self.root / "search-index.bin").write_bytes(gzip.compress(index[:-1]))
+        _word_index.cache_clear()
+        with self.assertRaisesRegex(ValueError, "different edition|damaged"):
+            self.open().search("final bar")
 
     def test_detect_corruption_before_read(self):
         self.textfile.write_bytes(gzip.compress(b"altered"))

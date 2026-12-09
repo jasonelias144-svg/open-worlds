@@ -1,5 +1,8 @@
 """The local operator's desk. Residents use the same Studio through their edition identity."""
 import argparse
+from contextlib import closing, contextmanager, nullcontext
+import sqlite3
+import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
@@ -64,7 +67,9 @@ class Desk(BaseHTTPRequestHandler):
                 obj = json.loads(self.rfile.read(size))
                 if not isinstance(obj,dict):
                     raise ValueError('Expected a JSON object.')
-                return self.write_route(u.path, obj)
+                edits_project = u.path in ('/api/create','/api/append','/api/finish')
+                with self.server.write_window() if edits_project else nullcontext():
+                    return self.write_route(u.path, obj)
             return self.read_route(u.path, q)
         except Conflict as exc:
             self.send_obj({'error':str(exc)},409)
@@ -136,8 +141,35 @@ class Desk(BaseHTTPRequestHandler):
         self.dispatch(True)
 
 
-def serve(studio, library, port=7349):
+class EditionWindow:
+    def __init__(self, path):
+        self.path=Path(path).resolve(strict=True)
+        with closing(self.connection('ro')) as conn:
+            self.start,self.end = (json.loads(conn.execute('SELECT value FROM config WHERE key=?',(key,)).fetchone()[0])
+                                   for key in ('start','end'))
+
+    def connection(self, mode):
+        return sqlite3.connect(self.path.as_uri()+'?mode='+mode,uri=True,timeout=10)
+
+    def check_clock(self):
+        if not self.start <= time.time() < self.end:
+            raise Conflict('The edition is outside its scheduled writing hours. Finished files remain available.')
+
+    @contextmanager
+    def guard(self):
+        self.check_clock()
+        with closing(self.connection('rw')) as conn:
+            conn.execute('BEGIN IMMEDIATE')
+            closed=json.loads(conn.execute("SELECT value FROM config WHERE key='closed'").fetchone()[0])
+            opened=conn.execute("SELECT 1 FROM turns WHERE id='opening' AND kind='opening'").fetchone()
+            if closed or not opened:
+                raise Conflict('The edition has not opened or has already closed.')
+            yield
+
+
+def serve(studio, library, port=7349, window=None):
     server=ThreadingHTTPServer(('127.0.0.1',port),Desk)
+    server.write_window = window.guard if window else nullcontext
     address=server.server_port
     server.studio, server.library, server.actor = studio, library, 'Commons desk operator'
     server.allowed_hosts = {f'127.0.0.1:{address}',f'localhost:{address}'}
@@ -149,6 +181,8 @@ if __name__ == '__main__':
     parser.add_argument('--store',required=True,type=Path)
     parser.add_argument('--history',required=True,type=Path)
     parser.add_argument('--port',default=7349,type=int)
+    parser.add_argument('--edition-db',type=Path,help='Gate edits on a Wayfarer opening receipt and its fixed clock')
     args=parser.parse_args()
-    with serve(Studio(args.store),HistoryLibrary(args.history),args.port) as server:
+    window=EditionWindow(args.edition_db) if args.edition_db else None
+    with serve(Studio(args.store,commit_check=window.check_clock if window else None),HistoryLibrary(args.history),args.port,window) as server:
         server.serve_forever()
