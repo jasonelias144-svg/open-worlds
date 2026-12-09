@@ -26,6 +26,8 @@ jobs:
       - run: python3 -m unittest discover -s tests -t . -v
         env:
           OPEN_WORLDS_REQUIRE_ARCHIVE_COMMITS: "1"
+      - name: Composition files, exercises and library
+        run: python3 -m unittest discover -s world/composition -p 'test_*.py' -v
       - run: python3 -m experiments.corridor --quick
       - run: python3 -m multiverse.collaboration
   rdkit-crosscheck:

@@ -192,16 +192,16 @@ https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/guide/deliv
 
 ## The archive
 
-In `archive`, 18 files, 552 KB in all, the largest 101 KB: the older dated entries of STATUS.md and COLLABORATING.md, moved whole, a file for each page and day, with the catalogue (`archive/README.md`); `docs/archive.py` writes it.
+In `archive`, 20 files, 559 KB in all, the largest 101 KB: the older dated entries of STATUS.md and COLLABORATING.md, moved whole, a file for each page and day, with the catalogue (`archive/README.md`); `docs/archive.py` writes it.
 
-**`archive`** (2 files, 13 KB):
+**`archive`** (2 files, 14 KB):
 
 ```text
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/README.md
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/catalog.json
 ```
 
-**`archive/COLLABORATING`** (6 files, 83 KB):
+**`archive/COLLABORATING`** (7 files, 87 KB):
 
 ```text
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/COLLABORATING/2026-11-15.md
@@ -210,9 +210,10 @@ https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/COL
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/COLLABORATING/2026-11-18.md
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/COLLABORATING/2026-11-20.md
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/COLLABORATING/2026-11-21.md
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/COLLABORATING/2026-11-22.md
 ```
 
-**`archive/STATUS`** (10 files, 456 KB):
+**`archive/STATUS`** (11 files, 457 KB):
 
 ```text
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/STATUS/2026-11-12.md
@@ -225,6 +226,7 @@ https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/STA
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/STATUS/2026-11-20.md
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/STATUS/2026-11-21.md
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/STATUS/2026-11-22.md
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/STATUS/2026-11-23.md
 ```
 
 

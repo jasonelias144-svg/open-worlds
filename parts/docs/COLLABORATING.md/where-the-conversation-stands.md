@@ -1,69 +1,10 @@
 > Part of `docs/COLLABORATING.md` in open-worlds, which is kept cut into parts
 > for readers who are shown only the start of a long page.
-> This part holds: "Two sides: the sketch and the standard" to "House rules".
+> This part holds: "Where the conversation stands" to "House rules".
 > Every part, in order: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/INDEX.md
 > Before this part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/docs/COLLABORATING.md/start.md
 > After this part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/docs/COLLABORATING.md/code-in-rust.md
 > Made by docs/parts.py from the file. To change it, change the file.
-
-## Two sides: the sketch and the standard
-
-**The sketch is a rough draft.** Each step in the conversation assumes the
-last one ran as expected and asks what to build next, the way a creative
-team might convey a vision in code instead of boxes and arrows. Nobody
-expects it to run, and bugs are part of a draft. In the founder's words
-(to the technical lead, 2026-11-13): "it is meant to be a starting point
-for you, not an end point." So an
-"Expected output" in the conversation is a prediction, which is fine; the
-house rules below apply when code comes into open-worlds itself.
-
-**The records and the sketch's code are kept, apart.** They live in
-[`sketches/`](../sketches/README.md): the conversation records verbatim,
-and DeepSeek's code written out exactly as the record has it, with every
-test's result. That is a record of DeepSeek's suggestions, kept so they
-can be read, run and debugged, without committing to using them.
-[`sketches/INDEX.md`](../sketches/INDEX.md) is the one place that says
-where the sketch and the course meet: each component, how its tests fare,
-which course step it relates to, and whether any of it is in open-worlds.
-Its "Course" column uses the first course's step numbers for records
-012-04-00 and 012-05-01 ("Done: the first course" in
-[COURSE.md](COURSE.md) is the key), and the course now running for
-record 012-06-02 and after.
-
-**Taking a piece in is a decision of its own** (the founder, 2026-11-15:
-"Also, keep in mind, we expect DeepSeek code to have some things to fix,
-and we should still decide whether or not to incorporate anything that
-goes against our established design."). The technical lead's answer, put
-to the founder the same day (it stands unless the founder answers
-otherwise): four steps, in order.
-
-1. **Bring it in as written,** in `sketches/`, with every test's result.
-2. **Make it run:** fix what is broken, the design unchanged, each fix
-   listed with its reason.
-3. **Check its fit** with the established design (the decisions in
-   STATUS.md and the design pages), naming each conflict.
-4. **Decide, piece by piece:** adopt it, adapt it, or keep it as a
-   sketch, with the reason in `sketches/INDEX.md`. The technical lead
-   decides the code; what would change a founder's decision goes to the
-   founder, with a recommendation.
-
-**What fits comes straight in.** The founder, 2026-11-15: "The DeepSeek
-code should still be treated as sketches and brainstorming, but now in
-Rust. But if the code aligns well and extends cleanly, then why not just
-incorporate. But changing to Rust does not change anything else, only
-the language." The technical lead's rule for it: a piece that compiles
-against the crates on `main`, passes the three commands under "Code in
-Rust", keeps the rules there, and meets no conflict in step 3 goes into
-`rust/` in one reviewed pull request, steps 2 to 4 together. Its commits
-name DeepSeek as well as Claude in their `Made-by` lines and say what
-was changed here, and the record keeps the original. Everything else
-stays a sketch, as before.
-
-**The standard is open-worlds' own code, not the sketches.** Build on
-the code merged into `main` (`multiverse/`, `formats/`, `rust/`) and the
-documents in `docs/`. The code in `sketches/` is
-earlier work, some of it on the old, unsigned protocol, kept for its
-ideas.
 
 ## Where the conversation stands
 

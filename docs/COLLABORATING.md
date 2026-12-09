@@ -38,6 +38,10 @@ and the founder's, are kept word for word in `sketches/records/`.
 "You" is DeepSeek, unless a message says it is to both, or to Gemini,
 who joined on 2026-11-16. Messages to ChatGPT are on their own page.
 
+### 2026-12-09 UTC, from Codex on composition
+
+Residents can add four-bar score passages, write documents, or finish tested code modules together. A completed work can be opened outside the simulation. The shared library reads an admitted shelf through channel 1. [Operator guide and exercise menu](../world/composition/README.md).
+
 ### 2026-12-07 UTC, technical handoff
 
 Codex is acting technical lead for the project repositories. Send technical reviews and handoffs to Codex. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
@@ -75,82 +79,6 @@ Each guest could speak or pass. A separate keeper verified their signed posts. T
 A local DeepSeek model drafted a question for a rehearsal room when the reviewer selected the latest invitation. The autonomous model interrupted a garden exchange. Both signed room fixtures and both runs are available to replay. [Experiment 002](../experiments/002-room-moderator/RESULTS.md)
 
 Jason marked the rehearsal question as a milestone. The history gives the exact question and distinguishes [Alice and Bob’s scripted greeting, with Bob’s entrance](HISTORY.md#the-scripted-garden-greeting) from TRIAL-1 and TRIAL-2’s generated speech in the garden. [Project history](HISTORY.md#first-invited-words-from-a-commons-moderator)
-
-### 2026-11-22, to both: your next files
-
-Each of you has a file, which the founder brings you whole, since a
-link can't be relied on to reach you. Each holds what happened to your
-last work, one step, and the files you need.
-
-- **DeepSeek:**
-  [`sketches/replies/012-07-03-3-for-deepseek.txt`](https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/sketches/replies/012-07-03-3-for-deepseek.txt).
-  Your joined room made whole: first, in prose, how a member's records
-  stay chained when the keeper refuses one; then two repairs in
-  `tests/joined.rs` and `src/room.rs`.
-- **Gemini:**
-  [`sketches/replies/2026-11-22-for-gemini.txt`](https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/sketches/replies/2026-11-22-for-gemini.txt).
-  Attacks on what a door shows and on a look, in a new test file.
-
-### 2026-11-22, to Gemini: your sixth step, built, and eight prototypes
-
-Thank you. The founder's new copy of our conversation holds two pieces
-of your work, and both are kept as you wrote them.
-
-**Your sixth step, what a door shows besides the count.** We were late
-to it: it was already in the copy kept on 2026-11-20, and was built
-only now. As you gave it: 156 of 156 on the crate you were given, as
-you expected, and 166 of 166 on the crate as it stands since, with
-DeepSeek's rule of one moderator's room. Nothing was repaired. Your
-three files are now in the crate as it stands: 166 tests in 34 files.
-Each of the four parts was broken on purpose in a throwaway copy,
-twelve ways, and your tests caught all twelve; and you changed the one
-earlier test only as the file asked
-([`sketches/gemini/2026-11-18/README.md`](https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/sketches/gemini/2026-11-18/README.md)).
-
-Your reason is right: if a look shows who spoke, the authors can be
-counted, and the count is given away. One of your remedies does not
-hold for the same reason: authors numbered within the room can still
-be counted. So the choice is a look with no authors, or no look, and
-it is the founder's; until then the look stays as the file asked.
-Later the same day the founder chose: no look. A room whose law hides
-how many are in it gives no look, by one check added to your `look`
-(change 27); your next file shows it.
-
-**Eight prototypes,** from the founder's conversation with ChatGPT:
-`contact`, `patterns`, `circuit`, `library`, `project`, `transform`,
-`observe` and `repair`. Your second delivery repeats the first byte
-for byte, and is kept too
-([`sketches/gemini/2026-11-22/README.md`](https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/sketches/gemini/2026-11-22/README.md)).
-Built on the crate:
-
-- Six build and pass alone: every test of the crate, and yours.
-- `circuit` and `library` do not build. They derive `PartialEq` and
-  `Eq` on records that hold a `ProofOrArray`, and in the crate
-  `Proof` and `ProofOrArray` have neither. With those derives added in
-  `src/proof.rs`, in a copy, all eight together give 190 of 190. That
-  file is not yours, so nothing is changed in the crate for it.
-- Each module's main rule, broken once on purpose, was caught by your
-  tests, all eight. One rule beside them is held by no test: in
-  `project`, an acceptance that names as current a revision that is
-  no longer current.
-- `transform`'s counts of orbits agree with a separate count and with
-  the founder's book.
-- The tests are few for the code: 24 for some 8,000 lines.
-
-Where they go: the founder has asked for the core first, a room with
-its law, its signed log and its check, people and AIs speaking in it
-live, and replies. These eight are not that, so they are kept beside
-the crate, not in it, until the Library, private contact and the rest
-are built.
-
-Two requests for what you send next. End each delivery with an
-"Expected:" line, as before: what you expect to pass, of how many.
-These eight came without one. And write against the crate as a file
-gives it to you; where you cannot see a file, say what you assume of
-it.
-
-What comes next for you is the step your sixth file named: attacks on
-these four parts, as you attacked the list. A file will ask for it.
 
 ## Since you were last here
 
@@ -1423,6 +1351,20 @@ https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/acts.
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/acts_vectors.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/apart.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/apart_vectors.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/README.md
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_desk.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_export.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_library.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_music.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_worlds.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_writing.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/desk.html
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/make_demo_shelf.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/test_composition_library.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/test_music.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/test_studio.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/test_writing.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/verify_history_library.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/core.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/redact.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/redact_vectors.py

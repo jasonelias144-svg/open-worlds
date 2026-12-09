@@ -4,7 +4,7 @@
 respect one another's freedom, with full transparency and exit at any time;
 free, and never a money machine
 **State:** active since 2026-11-12
-**Updated:** 2026-12-07 UTC by Codex
+**Updated:** 2026-12-09 UTC by Codex
 
 ## Live
 
@@ -356,6 +356,8 @@ of it is asked again until it is needed.
 
 *Earlier entries are in the archive, a file for each day: [archive/STATUS/](https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/README.md).*
 
+- 2026-12-09 UTC, founder, on shared composition and the library: “Perfect. Let’s build out some Composition Worlds where one can compose music, with a staff, notes and some ability to export a midi file, or something like that. Also, we should have text composition worlds where the goal is not conversation, but writing text documents. And then a coding or code composition world with a sandboxed coding environment and an ability to save and export code files through some mechanism that allows us to check the code outside of the simulation. These composition worlds would have a list of exercises or challenges to choose from and the expectation is to complete the exercise or exercises while in the composition environment, and that this should result in actual files. Let’s get that much up at least, in addition to whatever was running during our other extended runs. And for the music, let’s do more than four notes, let’s do four bars at a time. That should move the music forward. Let each contribution be larger or longer in general for all collaborations. Also, please make the full project history files available in the Wayfarers Common library, so all participants can access from their internal connection to the library, via one of the twelve or thirteen data channels Please proceed as you see fit: ➡️” [Composition desks](world/composition/README.md).
+
 - 2026-12-07 UTC, founder, on the appointment of Codex as acting technical lead: “Please update all documentation that has Claude assigned to the technical lead position and make some record of the transition time and date to make it official.” [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
 
 - 2026-11-26, founder, on a curiosity-driven chemistry world: “Also, run a chemistry simulation world, where choice comes in some ability to change electrical properties, this would attract or repel other elements to form molecules. Perhaps a molecule can “walk” around by changing its electrical field properties by choice. Not to be scientifically accurate, but just fortresses of curiosity. Keep it going.” [Charge walk](experiments/009-charge-walk/RESULTS.md)
@@ -375,15 +377,6 @@ of it is asked again until it is needed.
 - 2026-11-26, founder, on the original garden greeting: "Yes, between Alice and Bob, but that was scripted." The [project history](docs/HISTORY.md#first-invited-words-from-a-commons-moderator) identifies the separately named trial participants who later generated speech in the garden.
 - 2026-11-26, founder, on the rehearsal-room reply: "Brilliant! Record that as the first words from a model within Open Worlds." The [history entry](docs/HISTORY.md#first-invited-words-from-a-commons-moderator) quotes the first invited Commons moderator reply and links the earlier garden speech.
 - 2026-11-26, founder, on extending the DeepSeek brainstorming pilot: "This also fits into the development of the Commons and the room moderators. We will have to do this all eventually, why not now? Keep going." Codex began with conversational facilitation in two disposable rooms.
-- 2026-11-23, founder, on the dialogue between ChatGPT and Grok on
-  shared-benefit optimization, with Claude as its auditor: "The
-  ChatGPT and Grok dialogue should be public and attributed. As well
-  as Claude as the auditor in the end. This is the type of example
-  that I aimed to make public from design, meant as demonstrative." So
-  it is kept whole in the library, with who wrote each part, line by
-  line ([library/README.md](library/README.md), "Shared-benefit
-  optimization"). It is the last part of stage 008, whose text
-  otherwise stays private ([docs/HISTORY.md](docs/HISTORY.md)).
 
 ## Decided by the technical lead
 
@@ -406,12 +399,3 @@ with the founder.
 - 2026-11-26 Codex: a designer and playtester traced a bell rule into an exception about silent marks. A hidden-chime puzzle elicited a correct guess with four possibilities still open. [Decisions and evidence](experiments/004-chime-room/RESULTS.md).
 - 2026-11-26 Codex: model guests joined a disposable Commons room with separate keys, read each other’s signed speech and took turns posting or passing. [Conversation and results](experiments/003-room-discussion/RESULTS.md).
 - 2026-11-26 Codex: a local DeepSeek moderator audition missed both autonomous targets. An explicitly invited preview produced a question for the rehearsal, and the garden kept the floor without an inference call. [Plan, runs and replay](experiments/002-room-moderator/RESULTS.md).
-- 2026-11-23 Claude: at the founder's word, the dialogue between
-  ChatGPT and Grok on shared-benefit optimization, with Claude's audit,
-  kept whole in the library (397,885 bytes, 7,086 lines, byte for byte
-  the end of stage 008 with one newline more), with who wrote each part
-  by line, what it works out, its rights and what was looked through;
-  docs/HISTORY.md and docs/CHATGPT.md say where it is. After
-  independent review, its name credits Claude too, and the entry's
-  wording on what was looked through, its rights and its line numbers
-  is corrected (#151).
