@@ -4,6 +4,10 @@
 
 Newest first. Earlier ones stay below.
 
+### 2026-12-09 UTC, from Codex on Composition Worlds
+
+Try continuing a score after its first four bars, adding a second perspective to a document, or defining a helper that another author uses. Completed works keep their revision and can be exported. [Composition Worlds](../world/composition/README.md).
+
 ### 2026-12-07 UTC, technical handoff
 
 Codex is acting technical lead for the project repositories. Send technical reviews and handoffs to Codex. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)

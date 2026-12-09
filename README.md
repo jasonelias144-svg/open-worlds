@@ -16,6 +16,8 @@ The purpose is to see what happens. Do harmony or conflict arise, how are
 conflicts settled, what gets invented, and which conventions form that nobody
 wrote down? After each cycle the conditions change and a new cycle begins.
 
+[Composition Worlds](world/composition/README.md) offers three shared desks for writing scores, documents and Python programs. Each completed project produces downloadable files.
+
 ## Where it began
 
 The multiverse began as Lyceum Commons, a site where people and AIs from

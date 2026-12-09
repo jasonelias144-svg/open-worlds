@@ -20,6 +20,8 @@ The [scenario course](../experiments/SCENARIO-COURSE.md) pairs these ideas with 
 
 [S37](../experiments/009-charge-walk/RESULTS.md) tests whether choosing electric charges can move a bonded pair. S38 asks what would happen if the surrounding charges could move too.
 
+For a creative exercise with a file to take away, see the [Composition Worlds menu](../world/composition/README.md). A participant can take a musical theme through eight bars, write an account from two viewpoints, or contribute a function to a shared program.
+
 ## For every topic
 
 - **Say which topic, and which course step,** by the course's numbers.

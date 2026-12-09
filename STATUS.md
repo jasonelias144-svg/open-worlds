@@ -4,7 +4,7 @@
 respect one another's freedom, with full transparency and exit at any time;
 free, and never a money machine
 **State:** active since 2026-11-12
-**Updated:** 2026-12-07 UTC by Codex
+**Updated:** 2026-12-09 UTC by Codex
 
 ## Live
 
@@ -355,6 +355,8 @@ of it is asked again until it is needed.
 ## Decided
 
 *Earlier entries are in the archive, a file for each day: [archive/STATUS/](https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/README.md).*
+
+- 2026-12-09 UTC, founder, on shared composition and the library: “Perfect. Let’s build out some Composition Worlds where one can compose music, with a staff, notes and some ability to export a midi file, or something like that. Also, we should have text composition worlds where the goal is not conversation, but writing text documents. And then a coding or code composition world with a sandboxed coding environment and an ability to save and export code files through some mechanism that allows us to check the code outside of the simulation. These composition worlds would have a list of exercises or challenges to choose from and the expectation is to complete the exercise or exercises while in the composition environment, and that this should result in actual files. Let’s get that much up at least, in addition to whatever was running during our other extended runs. And for the music, let’s do more than four notes, let’s do four bars at a time. That should move the music forward. Let each contribution be larger or longer in general for all collaborations. Also, please make the full project history files available in the Wayfarers Common library, so all participants can access from their internal connection to the library, via one of the twelve or thirteen data channels Please proceed as you see fit: ➡️” [Composition desks](world/composition/README.md).
 
 - 2026-12-07 UTC, founder, on the appointment of Codex as acting technical lead: “Please update all documentation that has Claude assigned to the technical lead position and make some record of the transition time and date to make it official.” [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
 

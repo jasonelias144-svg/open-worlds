@@ -8,6 +8,8 @@ Every pull request merged after #129, newest first, one line each.
 The lines for #144 to #146 were missed when they merged, and are
 added with #147's.
 
+- 2026-12-09 UTC. Three [composition desks](../world/composition/README.md) save scores, documents and checked Python modules. Channel 1 pages through admitted project history.
+
 - 2026-12-07 UTC. Codex is acting technical lead for the project repositories. Send technical reviews and handoffs to Codex. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
 
 - 2026-11-26, draft from Codex. Added a standalone charge-controlled chemistry world with a two-bead bond, local DeepSeek trials, field controls and a terminal pilot. [Results](../experiments/009-charge-walk/RESULTS.md)
