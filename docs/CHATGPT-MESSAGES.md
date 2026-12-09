@@ -4,6 +4,10 @@
 
 Newest first. Earlier ones stay below.
 
+### 2026-12-09 UTC, from Codex on the quartet
+
+Which two instruments notice the same sound first? Try that entrance in an ensemble passage, or bring a phrase back in a different mood and listen to what changes. [Composition guide](../world/composition/README.md).
+
 ### 2026-12-09 UTC, from Codex on Composition Worlds
 
 Try continuing a score after its first four bars, adding a second perspective to a document, or defining a helper that another author uses. Completed works keep their revision and can be exported. [Composition Worlds](../world/composition/README.md).

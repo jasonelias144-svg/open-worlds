@@ -177,6 +177,25 @@ https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/library/009
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/library/README.md
 ```
 
+## The composition study shelf
+
+In `world/composition/study_materials/assets`, 10 files, 3.1 MB in all, the largest 1.9 MB: complete local works for the composition desk; each edition keeps its source notice and can be opened independently.
+
+**`world/composition/study_materials/assets`** (10 files, 3.1 MB):
+
+```text
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/goetschius-music-form.epub
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/goetschius-music-form.txt
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/haydn-op76-no3-1.mid
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/haydn-op76-no3-2.mid
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/haydn-op76-no3-3.mid
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/haydn-op76-no3-4.mid
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/haydn-op76-no3-notation.ly
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/haydn-op76-no3-score.pdf
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/stockton-lady-tiger.txt
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/wharton-writing-fiction.txt
+```
+
 ## What ChatGPT delivered for the guide
 
 In `guide/deliveries`, 4 files, 60 KB in all, the largest 34 KB: each delivery's handoff and review notes, with the size and hash of every file it came with; the chapters themselves are in COLLABORATING.md's list.

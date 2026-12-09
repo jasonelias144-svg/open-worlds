@@ -421,11 +421,12 @@ https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/world
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/world/apart_vectors.py/03.txt
 ```
 
-## `world/composition/desk.html`, in 2 parts
+## `world/composition/desk.html`, in 3 parts
 
 ```text
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/world/composition/desk.html/01.txt
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/world/composition/desk.html/02.txt
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/world/composition/desk.html/03.txt
 ```
 
 ## Left whole
@@ -436,6 +437,8 @@ Longer than 28,000 bytes, and not cut:
 - `experiments/009-charge-walk/walk.gif`: not text.
 - `rust/Cargo.lock`: the lock file cargo writes.
 - `vectors/` (11 of its files): test vectors, which programs check and nobody reads through.
+- `world/composition/study_lessons/bell-delayed-cello.mp3`: not text.
+- `world/composition/study_lessons/bell-quartet.mp3`: not text.
 - The files of record, which [docs/FILES.md](../docs/FILES.md)
   lists: the conversation records, the code taken from them,
   what DeepSeek and Gemini were given in reply, and experiment

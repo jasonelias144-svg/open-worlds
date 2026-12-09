@@ -1,2 +1,6 @@
 parts/** linguist-generated=true
 docs/FILES.md linguist-generated=true
+
+# The shelf verifies its assets on every file download, including on Windows.
+world/composition/study_lessons/** -text
+world/composition/study_materials/assets/** -text -whitespace linguist-vendored=true

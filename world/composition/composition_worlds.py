@@ -28,20 +28,27 @@ def digest(data):
 
 
 def catalog():
-    titles = {'four-bar-theme': 'Four-bar theme', 'question-answer': 'Question and answer',
-              'rhythmic-variation': 'Rhythmic variation'}
-    bars = 'C4/4 D4/4 E4/4 G4/4 | G4/2 R/4 E4/4 | F4/4 E4/4 D4/2 | C4/1'
-    return {'music': [dict(id=key, title=titles.get(key, key), brief=prompt,
-                           starter=getattr(music, 'EXAMPLES', {}).get(key, bars), extension='mid')
-                      for key, prompt in music.CHALLENGES.items()],
-            'text': writing.challenges('text'), 'code': writing.challenges('code')}
+    music_order = ('open-score', 'happy-music', 'sad-music', 'chosen-mood', 'string-quartet',
+                   'four-bar-theme', 'question-answer', 'rhythmic-variation')
+    shelves = {
+        'string-quartet': ['quartet-handoff', 'someone-answers', 'haydn-emperor'],
+        'field-guide': ['useful-guide', 'wharton-fiction'],
+        'two-perspectives': ['two-witnesses', 'wharton-fiction', 'stockton-lady-tiger'],
+        'verse-cycle': ['useful-guide', 'two-witnesses'],
+    }
+    music_menu = [dict(id=key, title=music.TITLES[key], brief=music.CHALLENGES[key],
+                       starter=music.EXAMPLES[key], extension='mid',
+                       study=shelves.get(key, ['first-melodies', 'goetschius-form']))
+                  for key in music_order]
+    text_menu = [dict(entry, study=shelves[entry['id']]) for entry in writing.challenges('text')]
+    return {'music': music_menu, 'text': text_menu, 'code': writing.challenges('code')}
 
 
 def render(kind, challenge, title, bodies, *, complete):
     if kind == 'music':
         if not bodies:
-            raise ValueError('Add four complete bars before exporting the score.')
-        rendered = music.render(title, bodies)
+            raise ValueError('Add music before exporting the score.')
+        rendered = music.render(title, bodies, challenge=challenge, complete=complete)
         return {'score.' + suffix: data for suffix, data in rendered.items()}
     function = writing.compose if complete else writing.export_draft
     return function(kind, challenge, bodies, title=title)
@@ -98,6 +105,8 @@ class Studio:
                 'SELECT revision,author,body FROM edits WHERE project=? ORDER BY revision', (project_id,))]
             row['files'] = [dict(r) for r in conn.execute(
                 'SELECT name,sha256,length(content) AS bytes,revision FROM files WHERE project=? ORDER BY name', (project_id,))]
+            if row['kind'] == 'music':
+                row['music_state'] = music.assess(row['challenge_id'], [e['body'] for e in row['contributions']])
             if row['kind'] == 'code':
                 parts = [r['body'] for r in row['contributions']]
                 row['current_source'] = (writing.export_draft('code', row['challenge_id'], parts)['solution.py']
@@ -147,10 +156,13 @@ class Studio:
                         body = music.validate_contribution(challenge, body)
                     else:
                         body = writing.validate_contribution(kind, challenge, body)
-                    if kind == 'code':
+                    if kind in ('code', 'music'):
                         prior = [r[0] for r in conn.execute(
                             'SELECT body FROM edits WHERE project=? ORDER BY revision', (project_id,))]
-                        writing.export_draft(kind, challenge, prior + [body])
+                        if kind == 'music':
+                            music.assess(challenge, prior + [body])
+                        else:
+                            writing.export_draft(kind, challenge, prior + [body])
                     conn.execute('INSERT INTO edits VALUES(?,?,?,?)', (project_id, expected+1, actor, body))
                     conn.execute('UPDATE projects SET revision=? WHERE id=?', (expected+1, project_id))
                 elif operation == 'finish':

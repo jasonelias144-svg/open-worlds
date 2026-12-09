@@ -12,6 +12,7 @@ import composition_music as music
 import composition_writing as writing
 from composition_library import HistoryLibrary
 from composition_worlds import Conflict, Studio
+from composition_study import StudyShelf
 
 
 def media_type(name):
@@ -83,6 +84,16 @@ class Desk(BaseHTTPRequestHandler):
         studio, library = self.server.studio, self.server.library
         if path == '/':
             return self.send_bytes(200, Path(__file__).with_name('desk.html').read_bytes(), 'text/html; charset=utf-8')
+        if path == '/api/study':
+            return self.send_obj(self.server.study.list(q.get('subject')))
+        if path == '/api/study/read':
+            return self.send_obj(self.server.study.read(q['id'], offset=int(q.get('offset', 0)),
+                                                       limit=int(q.get('limit', 3500)), name=q.get('name')))
+        if path == '/api/study/file':
+            shelf = self.server.study
+            name, data = shelf.file(q['id'], q['name'])
+            asset = next(a for a in shelf.items[q['id']]['assets'] if a['name'] == q['name'])
+            return self.send_bytes(200, data, asset['media_type'], name)
         if path == '/api/catalog':
             return self.send_obj(studio.catalog())
         if path == '/api/projects':
@@ -121,8 +132,16 @@ class Desk(BaseHTTPRequestHandler):
                     result = s.finish(obj['id'], actor, obj['expected_revision'], obj['request_id'])
             return self.send_obj(result)
         if path == '/api/music-preview':
-            body=music.validate_contribution(obj['challenge_id'],obj['body'])
-            return self.send_bytes(200,music.render('Four-bar preview',[body])['svg'],'image/svg+xml')
+            challenge = obj['challenge_id']
+            bodies, title = [], 'Music preview'
+            if obj.get('id'):
+                project = s.project(obj['id'])
+                if project['kind'] != 'music' or project['challenge_id'] != challenge:
+                    raise ValueError('Choose a matching music project.')
+                bodies = [edit['body'] for edit in project['contributions']]
+                title = project['title']
+            bodies.append(music.validate_contribution(challenge, obj['body']))
+            return self.send_bytes(200, music.render(title, bodies, challenge=challenge)['svg'], 'image/svg+xml')
         if path in ('/api/code-test','/api/code-run'):
             project=s.project(obj['id'])
             if project['kind'] != 'code':
@@ -172,6 +191,7 @@ class EditionWindow:
 def serve(studio, library, port=7349, window=None):
     server=ThreadingHTTPServer(('127.0.0.1',port),Desk)
     server.write_window = window.guard if window else nullcontext
+    server.study = StudyShelf()
     address=server.server_port
     server.studio, server.library, server.actor = studio, library, 'Commons desk operator'
     server.allowed_hosts = {f'127.0.0.1:{address}',f'localhost:{address}'}

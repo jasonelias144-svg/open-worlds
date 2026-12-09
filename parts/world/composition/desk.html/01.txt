@@ -82,7 +82,7 @@ input[type=search]{appearance:none}a{color:#285940}
 .document-text{white-space:pre-wrap;overflow-wrap:anywhere;font-family:var(--display);font-size:1.08rem;line-height:1.65;margin-top:14px}
 #full-score{width:100%;max-height:65vh;object-fit:contain;object-position:left top;display:block;border:1px solid var(--line);border-radius:4px;margin-top:12px;background:white}
 #example{display:block;margin-top:6px}
-.paging{display:flex;gap:8px;margin-top:9px}
+.study-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr));gap:10px;margin:12px 0}.study-grid button{align-items:flex-start;flex-direction:column;text-align:left}.study-grid button[aria-pressed=true]{border-color:var(--dark);background:var(--tint)}#study-page{max-height:22rem;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:1rem/1.6 var(--display)}.study-media{margin:12px 0}.study-media figure{margin:9px 0}.study-media figcaption{font-size:.85rem;font-weight:650;margin:3px 0}.study-media audio{width:min(100%,430px);display:block}.study-media img{display:block;max-width:100%;max-height:55vh;object-fit:contain;object-position:left top;border:1px solid var(--line)}#study-source{overflow-wrap:anywhere}#part-progress{margin:.4rem 0}.paging{display:flex;gap:8px;margin-top:9px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:730px){main{padding-top:14px}.layout{display:flex;flex-direction:column;gap:15px}.layout>*{width:100%}aside{border:none;padding:0}aside>details{padding:10px 13px;border:1px solid var(--line);border-radius:6px}aside>details>summary{font-weight:650}.railsection:first-of-type{padding-top:12px}.list{max-height:190px}.staff-bar{padding-inline:4px}h1{margin-top:13px;margin-bottom:8px}.top{padding-block:8px}nav{gap:5px}.panel{padding:14px}.toolbar{gap:5px}.toolbar>div{min-width:52px}}
 @media(min-width:731px){aside>details>summary{display:none}}
@@ -106,21 +106,30 @@ input[type=search]{appearance:none}a{color:#285940}
 <div class="railsection"><h3>Room projects</h3><div id="project-list" class="list"></div><div class="actions"><button type="button" id="refresh-projects">Refresh list</button></div></div>
 </details></aside>
 <div class="panel">
+<details id="study" class="railsection"><summary><strong>Study shelf</strong> <small>Lessons, books and worked examples</small></summary>
+<div class="toolbar"><div><label for="study-subject">Subject</label><select id="study-subject"><option value="music">Music</option><option value="writing">Writing</option></select></div><button id="back-to-draft" type="button">Return to desk</button></div>
+<p id="study-status" class="hint" role="status"></p><div class="study-grid" id="study-items" aria-label="Study titles"></div>
+<article id="study-reader" hidden><h3 id="study-title"></h3><p id="study-description" class="hint"></p><div class="actions" id="study-passages" aria-label="Suggested passages"></div><pre id="study-page" tabindex="0"></pre><p class="hint" id="study-position"></p>
+<div class="actions"><button type="button" id="study-first" hidden>Read from beginning</button><button id="study-prev" type="button">Previous page</button><button id="study-next" type="button">Next page</button><button id="resume-draft" type="button">Return to desk</button></div>
+<div id="study-media" class="study-media"></div><div id="study-files" class="actions"></div><p class="hint" id="study-source"></p></article>
+</details>
 <div id="empty"><p class="room-name" id="empty-room"></p><h2>Choose an exercise</h2><p class="hint">Start a project or open a shared work to continue composing.</p></div>
 <div id="work" hidden>
 <div class="desk-head"><div><p class="room-name" id="room-name"></p><h2 id="work-title"></h2></div><button type="button" id="refresh-work">Read latest</button></div>
 <p id="project-meta" class="meta"></p><p id="work-brief"></p><p class="hint" id="work-rules"></p><details id="case-list" hidden><summary class="hint">Exercise test cases</summary><pre id="cases"></pre></details>
 <section id="entry" class="workline">
 <h3 id="editor-title">Next contribution</h3><div id="music-controls" hidden>
+<div id="mood-box" class="field" hidden><label for="mood">Chosen mood</label><input id="mood" maxlength="60" placeholder="For example, quiet anticipation"></div>
+<div id="quartet-controls" hidden><div class="toolbar"><div id="pick-part"><label for="part">Instrument</label><select id="part"><option>Violin I</option><option>Violin II</option><option>Viola</option><option>Cello</option></select></div><div><label for="revise-at">Starting bar to revise</label><input type="number" id="revise-at" value="1" min="1" max="256" style="width:8em"></div><button type="button" id="load-part">Load a saved bar to revise</button></div><p id="part-progress" class="hint"></p></div>
 <div id="staff" class="staff"><div class="staff-bars" id="bars" role="group" aria-label="Select a bar to edit"></div></div>
 <div class="toolbar"><div><label for="pitch">Pitch</label><select id="pitch"></select></div><div><label for="octave">Octave</label><select id="octave"></select></div><div><label for="duration">Duration</label><select id="duration"><option value="1">Whole</option><option value="2">Half</option><option value="4" selected>Quarter</option><option value="8">Eighth</option><option value="16">Sixteenth</option></select></div><div><label for="dot">Dot</label><select id="dot"><option value="">None</option><option value=".">Dotted</option></select></div><button id="add-note" type="button">Add note</button><button id="add-rest" type="button">Add rest</button><button id="remove-note" type="button">Undo last in bar</button></div>
-<p id="staff-status" class="hint"></p></div>
+<div id="length-controls" class="actions" hidden><button id="add-bar" type="button">Add bar</button><button id="remove-bar" type="button">Remove empty last bar</button></div><p id="staff-status" class="hint"></p></div>
 <div class="field"><label for="body-input" id="body-label">Contribution</label><textarea id="body-input" spellcheck="false"></textarea><p id="body-hint" class="hint"></p></div>
 <div id="conflict" hidden><p class="hint warning">Another contribution was saved. Compare your draft with the latest saved contribution below.</p><button id="rebase" type="button">Use the latest revision as my base</button></div><details id="starter-info" hidden><summary class="hint">Exercise starter</summary><pre id="example"></pre><button type="button" id="use-starter">Use starter in empty editor</button></details>
-<div class="actions"><button class="primary" id="save-contribution" type="button">Save contribution</button><button hidden id="test-code" type="button">Test code</button><button hidden id="play" type="button">Play four bars</button><button hidden id="stop" type="button">Stop playback</button></div>
+<div class="actions"><button class="primary" id="save-contribution" type="button">Save contribution</button><button hidden id="test-code" type="button">Test code</button><button hidden id="draft-score" type="button">Preview draft staff</button><button hidden id="play" type="button">Play four bars</button><button hidden id="stop" type="button">Stop playback</button></div>
 <details id="code-lab" class="workline" hidden><summary>Try a function with your own inputs</summary><div class="field"><label for="function-name">Function name</label><input id="function-name" autocomplete="off" spellcheck="false"></div><div class="field"><label for="arguments">Integer arguments, separated by commas</label><input id="arguments" placeholder="3, 7" autocomplete="off" spellcheck="false"></div><div class="actions"><button id="run-function" type="button">Run in sandbox</button><output id="function-result" role="status"></output></div></details>
 </section>
-<section class="workline"><h3>Files</h3><div class="actions" id="files"></div><div class="actions"><button id="finish" type="button">Check and finish exercise</button><button id="show-score" type="button" hidden>View full score</button></div><img id="full-score" alt="Staff notation for the saved composition" hidden></section>
+<section class="workline"><h3>Files</h3><div class="actions" id="files"></div><div class="actions"><button id="finish" type="button">Check and finish exercise</button><button id="listen-score" type="button" hidden>Play saved score</button><button id="stop-score" type="button" hidden>Stop saved score</button><button id="show-score" type="button" hidden>View full score</button></div><img id="full-score" alt="Staff notation for the saved composition" hidden></section>
 <section class="workline"><h3>Saved contributions</h3><div id="history"></div></section>
 </div></div>
 </section>
@@ -147,7 +156,15 @@ const rooms = {music:'Music room', text:'Writing room', code:'Code workshop', li
 const drafts = new Map(), selected = {}, titles = {}, challengeChoices = {};
 let room='music', catalog={}, projects=[], work=null, focusBar=0, serial=0, writing=false;
 let resultSerial=0, readSerial=0, listState={prior:[],offset:0,next:null}, readState=null;
-let audio=null;
+let draftScoreURL=null,scoreSerial=0;
+let audio=null,studyListSerial=0,studyPageSerial=0,studyItems=[],studyBook=null,studyBack=[],studyPage=null,studyName=null;
+const musicKinds={flex:new Set(['open-score','happy-music','sad-music','chosen-mood','string-quartet']),parts:['Violin I','Violin II','Viola','Cello']};
+const isQuartet=()=>work?.challenge_id==='string-quartet';
+const isFlex=()=>musicKinds.flex.has(work?.challenge_id);
+const selectedPart=()=>$('part').value;
+const quartetRow=/^\s*(Violin II|Violin I|Viola|Cello)(?:\s*@\s*(\d+))?\s*:\s*(.*)$/i;
+const moodRow=/^\s*Mood:\s*(.*)$/i;
+let draftParts=new Map();
 const svgNS='http://www.w3.org/2000/svg';
 const say=(s,bad=false)=>{ $('notice').textContent=s; $('notice').classList.toggle('error',bad); };
 const apiURL=(route, params={})=>{
@@ -177,10 +194,15 @@ function keepDraft(){
     drafts.set(work.id,{body:cur,base:prev?.base??work.revision,bar:focusBar,edited:prev?.edited||false});
   }
 }
+function resetScore(){
+  ++scoreSerial;if(draftScoreURL){URL.revokeObjectURL(draftScoreURL);draftScoreURL=null;}
+  $('full-score').hidden=true;$('full-score').removeAttribute('src');
+}
 function editBody(value) {
+  resetScore();
   $('body-input').value=value;
   if(work) drafts.set(work.id,{body:value,base:drafts.get(work.id)?.base??work.revision,bar:focusBar,edited:true});
-  if(room==='music') renderBars();
+  if(room==='music')renderBars();
 }
 function showChallenges(){
   const select=$('challenge');select.replaceChildren();
@@ -193,6 +215,7 @@ function setChallenge(){
   const exercise=(catalog[room]||[]).find(c=>c.id===$('challenge').value);
   $('challenge-brief').textContent=[exercise?.brief,exercise?.rules].filter(Boolean).join(' ');
   $('create').disabled=!exercise;
+  if(!work&&$('study').open)run(loadStudy);
 }
 function paintProjects(){
   const el=$('project-list');el.replaceChildren();
@@ -212,6 +235,8 @@ async function openRoom(kind) {
   if(writing)return;
   keepDraft();stopAudio();if(room!=='library') titles[room]=$('project-title').value;
   room=kind;work=null;const key=++serial;
+  clearStudyMedia();$('study').open=false;$('study-items').replaceChildren();$('study-subject').value=room==='text'?'writing':'music';$('study-reader').hidden=true;studyListSerial++;studyPageSerial++;
+  $('study').hidden=kind==='code';
   document.querySelectorAll('nav button').forEach(b=>{if(b.dataset.room===room)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   $('work-layout').hidden=room==='library';$('library-layout').hidden=room!=='library';
   say('');
@@ -237,18 +262,23 @@ function paintWork(p){
   const editable=p.status==='draft', music=p.kind==='music', code=p.kind==='code';
   $('entry').hidden=!editable;$('finish').hidden=!editable;
   $('music-controls').hidden=!music;$('play').hidden=!music;$('stop').hidden=true;
-  $('show-score').hidden=!music||!p.contributions.length;
-  $('full-score').hidden=true;$('full-score').removeAttribute('src');
+  $('show-score').hidden=!music||!p.contributions.length;$('draft-score').hidden=!music;resetScore();
   $('test-code').hidden=!code;$('code-lab').hidden=!code;$('function-result').textContent='';
   $('function-name').value=(/\bdef\s+([a-z][a-z0-9_]*)/.exec(p.current_source||exercise?.starter||'')||[])[1]||'';
-  $('editor-title').textContent=music?'Compose four bars':code?'Edit the program':'Write the next section';
-  $('save-contribution').textContent=music?'Add four bars':code?'Save code revision':'Add section';
+  const flexible=music&&isFlex(), quartet=music&&isQuartet(), chosen=p.challenge_id==='chosen-mood';
+  $('length-controls').hidden=!flexible;$('mood-box').hidden=!chosen;$('quartet-controls').hidden=!flexible;$('pick-part').hidden=!quartet;
+  $('part').value=draftParts.get(p.id)||'Violin I';
+  $('listen-score').hidden=!music||!p.contributions.length;$('stop-score').hidden=true;
+  $('play').textContent=quartet?'Play ensemble draft':flexible?'Play passage':'Play four bars';
+  $('editor-title').textContent=quartet?'Compose a quartet part':flexible?'Compose a passage':music?'Compose four bars':code?'Edit the program':'Write the next section';
+  $('save-contribution').textContent=quartet?'Save quartet parts':flexible?'Save passage':music?'Add four bars':code?'Save code revision':'Add section';
   $('body-label').textContent=music?'Note notation':code?'Python source':'Section text';
-  $('body-hint').textContent=music?'Four beats per bar. Choose notes above or type C4/4 for a quarter note and R/4 for a rest. Separate bars with |. Use five or more sounding notes.':
+  $('body-hint').textContent=quartet?'Each line starts with an instrument name and a colon. Add 1–16 full bars to any part. Use Cello @2: to revise from bar two. Parts can be saved separately.':
+    flexible?'Write 1–16 complete bars in 4/4 per contribution. Use C4/4 for a quarter note, R/4 for a rest and | between bars.':music?'Four beats per bar. Choose notes above or type C4/4 for a quarter note and R/4 for a rest. Separate bars with |. Use five or more sounding notes.':
     code?'Edit functions by name. The shared source retains other functions. Test the draft before finishing.':'Each contribution appends a section to the shared document.';
   $('body-input').className=p.kind;$('body-input').spellcheck=p.kind==='text';
   const d=drafts.get(p.id);
-  const fresh=code?(p.current_source||lastBody(p)||exercise?.starter||''):music?' | | | ':'';
+  const fresh=code?(p.current_source||lastBody(p)||exercise?.starter||''):music&&!flexible?' | | | ':'';
   const useDraft=d?.edited===true;
   $('body-input').value=useDraft?d.body:fresh;focusBar=useDraft?d.bar:0;
   const base=useDraft?d.base:p.revision;
@@ -256,7 +286,12 @@ function paintWork(p){
   $('conflict').hidden=base===p.revision||!editable;$('save-contribution').disabled=base!==p.revision;
   $('starter-info').hidden=!exercise?.starter||(!music&&code);
   $('example').textContent=exercise?.starter||'';
-  if(music)renderBars();
+  if(music){syncMood();renderBars();if(flexible)showPartProgress();}
+  $('back-to-draft').textContent=$('resume-draft').textContent=editable?'Return to this draft':'Return to score or document';
+  if($('study').open)run(loadStudy);
+  if(music&&editable&&p.music_state?.issues?.length&&p.contributions.length){
+    $('work-rules').textContent=[exercise?.rules,'To finish: '+p.music_state.issues.join(' ')].filter(Boolean).join(' ');
+  }
   const history=$('history');history.replaceChildren();
   for(const turn of [...p.contributions].reverse()){
     const d=node('details',undefined,'turn'), s=node('summary','Revision '+turn.revision);
@@ -268,104 +303,6 @@ function paintWork(p){
     const link=node('a',f.name,'download');link.download=f.name;link.href=apiURL('file',{id:p.id,name:f.name});
     if(f.sha256)link.title='SHA-256 '+f.sha256;files.append(link);
   }
-  if(!files.children.length)files.append(node('p','Finish the exercise to download its files.','hint'));
-  paintProjects();
-}
-async function openWork(id,collapse) {
-  if(writing)return;
-  keepDraft();stopAudio();const key=++serial,p=await api('project',{id});
-  if(key!==serial)return;
-  paintWork(p);say('');
-  if(collapse && matchMedia('(max-width:730px)').matches)$('work-shelf').open=false;
-}
-function newId(){
-  if(crypto.randomUUID)return crypto.randomUUID();
-  const a=new Uint8Array(16);crypto.getRandomValues(a);
-  return Array.from(a,x=>x.toString(16).padStart(2,'0')).join('');
-}
-const attempts=new Map();
-async function mutate(op,payload,success) {
-  if(writing)return;
-  writing=true;const editor=$('body-input'), submitted=editor.value;editor.readOnly=true;
-  const sig=JSON.stringify([op,payload]),rid=attempts.get(sig)||newId();attempts.set(sig,rid);
-  try {
-    const p=await api(op,{},Object.assign({request_id:rid},payload));
-    attempts.delete(sig);
-    if(op==='append' && editor.value===submitted)drafts.delete(p.id);
-    if(op==='create'){titles[room]='';$('project-title').value='';}
-    if(op!=='create')stopAudio();
-    const i=projects.findIndex(x=>x.id===p.id);if(i<0)projects.unshift(p);else projects[i]=p;
-    paintWork(p);
-    if(matchMedia('(max-width:730px)').matches)$('work-shelf').open=false;
-    say(success);
-  }catch(e){
-    // The SQLite write may have committed before a server or transport failure.
-    // A retry of the same payload must use the same request ID to repair exports.
-    if([400,401,403,404,405,409,410,413,415,422].includes(e.status))attempts.delete(sig);
-    if(e.status===409 && work){keepDraft();paintWork(await api('project',{id:work.id}));}
-    throw e;
-  }finally{writing=false;editor.readOnly=false;}
-}
-const pitches=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
-for(const pitch of pitches){const o=node('option',pitch.replace('#','♯'));o.value=pitch;$('pitch').append(o);}
-for(let n=3;n<=6;n++){const o=node('option',n);o.value=n;o.selected=n===4;$('octave').append(o);}
-function barParts(){
-  const bars=$('body-input').value.trim().split('|').map(b=>b.trim().split(/\s+/).filter(Boolean));
-  if(bars.length>4&&!bars[0].length)bars.shift();
-  if(bars.length>4&&!bars.at(-1).length)bars.pop();
-  return bars;
-}
-function parseTone(tok){
-  const m=/^(R|([A-G])([#b]?)([3-6]))\/(1|2|4|8|16)(\.?)$/i.exec(tok);
-  if(!m)return null;
-  const d=Number(m[5]),dotted=Boolean(m[6]),beats=(dotted?6:4)/d;if(m[1].toUpperCase()==='R')return {d,beats,rest:true,dotted};
-  const letter=m[2].toUpperCase(), octave=Number(m[4]);
-  const midi=(octave+1)*12+[0,2,4,5,7,9,11]['CDEFGAB'.indexOf(letter)]+(m[3]==='#'?1:m[3]==='b'?-1:0);
-  if(midi<48||midi>84||7*octave+'CDEFGAB'.indexOf(letter)>42)return null;
-  return {d,beats,letter,octave,acc:m[3],midi,dotted,step:7*(octave-4)+'CDEFGAB'.indexOf(letter)-2};
-}
-function svg(tag,attrs,value){
-  const n=document.createElementNS(svgNS,tag);
-  Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,String(v)));if(value!==undefined)n.textContent=value;return n;
-}
-function renderBars(){
-  const bars=barParts(),host=$('bars');host.replaceChildren();
-  for(let i=0;i<4;i++){
-    const tokens=bars[i]||[],tones=tokens.map(parseTone),beats=tones.reduce((s,t)=>s+(t?.beats||0),0);
-    const btn=node('button',undefined,'staff-bar');btn.type='button';
-    btn.setAttribute('aria-pressed',String(focusBar===i));btn.setAttribute('aria-label','Edit bar '+(i+1)+', '+beats+' of 4 beats');
-    btn.append(node('span','Bar '+(i+1)+' · '+beats+'/4 beats','bar-label'));
-    const art=svg('svg',{viewBox:'0 0 308 100','aria-hidden':true});
-    const line=(x1,y1,x2,y2,color='#798a7a')=>art.append(svg('line',{x1,y1,x2,y2,stroke:color,'stroke-width':1}));
-    for(let j=0;j<5;j++)line(4,33+7*j,302,33+7*j);
-    line(301,33,301,61);
-    let onset=0;
-    for(const t of tones){
-      if(!t)continue;
-      const x=14+Math.min(onset,3.96)*69;
-      if(t.rest){art.append(svg('text',{x,y:51,'font-size':15,fill:'#526355'},t.d===4?'𝄽':'r'));}else{
-        const ideal=61-3.5*t.step,y=Math.max(8,Math.min(87,ideal));
-        if(ideal===y){for(let ly=68;ly<=y;ly+=7)line(x-7,ly,x+7,ly);for(let ly=26;ly>=y;ly-=7)line(x-7,ly,x+7,ly);}
-        art.append(svg('ellipse',{cx:x,cy:y,rx:4.8,ry:3.1,fill:t.d<=2?'#fffdf7':'#254a38',stroke:'#254a38','stroke-width':1.3,transform:'rotate(-18 '+x+' '+y+')'}));
-        if(t.d!==1){
-          const downward=y<47,stemX=x+(downward?-4.3:4.3),sy=y+(downward?20:-20);
-          line(stemX,y,stemX,sy,'#254a38');
-          for(let f=0;f<(t.d===8?1:t.d===16?2:0);f++){
-            const start=sy+(downward?-4*f:4*f);line(stemX,start,stemX+4,start+(downward?-7:7),'#254a38');
-          }
-        }
-        if(t.dotted)art.append(svg('circle',{cx:x+9,cy:y-2,r:1.3,fill:'#254a38'}));
-        if(t.acc)art.append(svg('text',{x:x-11,y:y+3,'font-size':10},t.acc==='#'?'♯':'♭'));
-        if(y!==ideal)art.append(svg('text',{x,y:ideal<8?9:99,'font-size':8},t.letter+t.octave));
-      }
-      onset+=t.beats;
-    }
-    btn.append(art);btn.onclick=()=>{focusBar=i;renderBars();$('bars').children[i].focus();};host.append(btn);
-  }
-  const bad=bars.some(bar=>bar.some(t=>!parseTone(t)));
-  $('staff-status').textContent=bars.length>4?'The editor accepts four bars per contribution.':bad?'Some notation is incomplete. Edit the notation before saving.':'Treble staff · 4/4 · editing bar '+(focusBar+1)+'.';
-}
-function insertTone(rest){
 
 ------------------------------------------------------------------------
 The next part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/world/composition/desk.html/02.txt

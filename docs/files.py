@@ -48,6 +48,9 @@ KINDS = [
      "*Art of Peace and the Strategist*, and the dialogue between "
      "ChatGPT and Grok on shared-benefit optimization, with Claude's "
      "audit; each too large to read in one go"),
+    ("world/composition/study_materials/assets/", "The composition study shelf",
+     "complete local works for the composition desk; each edition keeps its "
+     "source notice and can be opened independently"),
     ("guide/deliveries/", "What ChatGPT delivered for the guide",
      "each delivery's handoff and review notes, with the size and hash "
      "of every file it came with; the chapters themselves are in "
