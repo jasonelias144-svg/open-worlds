@@ -68,9 +68,7 @@ class Desk(BaseHTTPRequestHandler):
                 obj = json.loads(self.rfile.read(size))
                 if not isinstance(obj,dict):
                     raise ValueError('Expected a JSON object.')
-                edits_project = u.path in ('/api/create','/api/append','/api/finish')
-                with self.server.write_window() if edits_project else nullcontext():
-                    return self.write_route(u.path, obj)
+                return self.write_route(u.path, obj)
             return self.read_route(u.path, q)
         except Conflict as exc:
             self.send_obj({'error':str(exc)},409)
@@ -113,12 +111,15 @@ class Desk(BaseHTTPRequestHandler):
     def write_route(self, path, obj):
         s=self.server.studio
         actor=self.server.actor
-        if path == '/api/create':
-            return self.send_obj(s.create(obj['kind'],obj['challenge_id'],obj['title'],actor,obj['request_id']))
-        if path == '/api/append':
-            return self.send_obj(s.append(obj['id'],actor,obj['body'],obj['expected_revision'],obj['request_id']))
-        if path == '/api/finish':
-            return self.send_obj(s.finish(obj['id'],actor,obj['expected_revision'],obj['request_id']))
+        if path in ('/api/create', '/api/append', '/api/finish'):
+            with self.server.write_window():
+                if path == '/api/create':
+                    result = s.create(obj['kind'], obj['challenge_id'], obj['title'], actor, obj['request_id'])
+                elif path == '/api/append':
+                    result = s.append(obj['id'], actor, obj['body'], obj['expected_revision'], obj['request_id'])
+                else:
+                    result = s.finish(obj['id'], actor, obj['expected_revision'], obj['request_id'])
+            return self.send_obj(result)
         if path == '/api/music-preview':
             body=music.validate_contribution(obj['challenge_id'],obj['body'])
             return self.send_bytes(200,music.render('Four-bar preview',[body])['svg'],'image/svg+xml')

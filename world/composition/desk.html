@@ -260,7 +260,7 @@ function paintWork(p){
     const link=node('a',f.name,'download');link.download=f.name;link.href=apiURL('file',{id:p.id,name:f.name});
     if(f.sha256)link.title='SHA-256 '+f.sha256;files.append(link);
   }
-  if(!files.children.length)files.append(node('p','Files appear when this project has a saved contribution.','hint'));
+  if(!files.children.length)files.append(node('p','Finish the exercise to download its files.','hint'));
   paintProjects();
 }
 async function openWork(id,collapse) {
@@ -291,7 +291,9 @@ async function mutate(op,payload,success) {
     if(matchMedia('(max-width:730px)').matches)$('work-shelf').open=false;
     say(success);
   }catch(e){
-    if(e.status!==undefined)attempts.delete(sig);
+    // The SQLite write may have committed before a server or transport failure.
+    // A retry of the same payload must use the same request ID to repair exports.
+    if([400,401,403,404,405,409,410,413,415,422].includes(e.status))attempts.delete(sig);
     if(e.status===409 && work){keepDraft();paintWork(await api('project',{id:work.id}));}
     throw e;
   }finally{writing=false;editor.readOnly=false;}

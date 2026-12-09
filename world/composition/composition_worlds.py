@@ -128,8 +128,8 @@ class Studio:
                 if challenge not in {r['id'] for r in catalog().get(kind, [])}:
                     raise ValueError('Choose an exercise from this room.')
                 title = clean(title, 'Title', 180)
-                if any(ord(ch) < 32 for ch in title):
-                    raise ValueError('Use a single-line title.')
+                if not title.isprintable() or (kind == 'music' and len(title) > 160):
+                    raise ValueError('Use a printable single-line title (up to 160 characters for scores).')
                 project_id = uuid.uuid4().hex[:24]
                 conn.execute("INSERT INTO projects VALUES(?,?,?,?,?,0,'draft',?)", (
                     project_id, kind, challenge, title, actor, datetime.now(timezone.utc).isoformat()))

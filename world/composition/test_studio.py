@@ -52,6 +52,51 @@ class SharedStudioTest(unittest.TestCase):
         with self.assertRaises(Conflict):
             s.append(p['id'],'Three',motif,3,'late')
 
+    def test_repair_post_commit_write_failure_and_title_bounds(self):
+        from unittest.mock import patch
+        s=self.studio
+        with self.assertRaises(ValueError):
+            s.create('music','four-bar-theme','A'*161,'One','long')
+        self.assertEqual(s.list_projects(),[])
+        p=s.create('music','four-bar-theme','A'*160,'One','ok')['id']
+        s.append(p,'One',EXAMPLES['four-bar-theme'],0,'bars')
+        with patch.object(s,'materialize',side_effect=OSError('simulated storage interruption')):
+            with self.assertRaises(OSError):
+                s.finish(p,'One',1,'complete')
+        self.assertEqual(s.project(p)['status'],'finished')
+        self.assertFalse((s.exports/p/'score.mid').exists())
+        recovered=Studio(self.temp.name)
+        meta=recovered.finish(p,'One',1,'complete')
+        self.assertEqual(meta['revision'],2)
+        self.assertEqual((s.exports/p/'score.mid').read_bytes(),s.export(p,'score.mid'))
+
+    def test_http_response_is_sent_after_releasing_the_edition(self):
+        from contextlib import contextmanager
+        from types import SimpleNamespace
+        from composition_desk import Desk
+
+        locked = []
+        @contextmanager
+        def guard():
+            locked.append(True)
+            try:
+                yield
+            finally:
+                locked.pop()
+
+        handler = object.__new__(Desk)
+        handler.server = SimpleNamespace(studio=self.studio, actor='One', write_window=guard)
+        responses = []
+        def receive(value):
+            self.assertFalse(locked)
+            responses.append(value)
+        handler.send_obj = receive
+        handler.write_route('/api/create', dict(kind='music', challenge_id='four-bar-theme', title='Rounds', request_id='new'))
+        project = responses[-1]['id']
+        handler.write_route('/api/append', dict(id=project, body=EXAMPLES['four-bar-theme'], expected_revision=0, request_id='bars'))
+        handler.write_route('/api/finish', dict(id=project, expected_revision=1, request_id='end'))
+        self.assertEqual(responses[-1]['status'], 'finished')
+
     def test_shared_code_draft_and_failed_finish(self):
         s=self.studio
         p=s.create('code','rain-gauge','Measuring rain','One','a')['id']

@@ -6,6 +6,8 @@ Before this part: https://raw.githubusercontent.com/jasonelias144-svg/open-world
 After this part: nothing; this is the last part.
 Made by docs/parts.py from the file. To change it, change the file.
 ------------------------------------------------------------------------
+  if(writing)return;
+  const bars=barParts();if(bars.length>4||bars.some(b=>b.some(t=>!parseTone(t))))throw Error('Correct the note notation before using the staff controls.');
   while(bars.length<4)bars.push([]);
   const beats=b=>b.reduce((n,s)=>n+parseTone(s).beats,0);
   const token=(rest?'R':$('pitch').value+$('octave').value)+'/'+$('duration').value+$('dot').value;
