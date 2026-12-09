@@ -123,7 +123,7 @@ input[type=search]{appearance:none}a{color:#285940}
 <div class="actions"><button class="primary" id="find">Find records</button></div></form>
 <div id="results" class="list"></div><div class="paging"><button id="prev-results" type="button">Previous results</button><button id="more-results" type="button">Next results</button></div></div></details></aside>
 <article class="panel" aria-label="Library reader"><p class="room-name">Project history channel</p><h2 id="read-title">Library reader</h2><p id="read-message" class="hint">Choose a record to read it here.</p><div id="reader" hidden><div class="document-text" id="read-text"></div>
-<div class="actions"><button id="prev-page" type="button">Previous page</button><button id="next-page" type="button">Next page</button><a id="read-file" class="download" download>Download full text</a><a id="read-original" class="download" download hidden>Download original</a></div></div></article>
+<div class="actions"><button id="from-start" type="button" hidden>Read from beginning</button><button id="prev-page" type="button">Previous page</button><button id="next-page" type="button">Next page</button><a id="read-file" class="download" download>Download full text</a><a id="read-original" class="download" download hidden>Download original</a></div></div></article>
 </section>
 </main>
 <script>
@@ -395,7 +395,8 @@ async function libraryList(reset=false,offset=0){
   const view=$('results');view.replaceChildren();
   for(const item of data.items){
     const btn=node('button');btn.type='button';btn.append(node('span',item.title));if(item.snippet)btn.append(node('small',item.snippet));
-    btn.onclick=()=>run(()=>readDoc(item,0,true));view.append(btn);
+    const start=[item.excerpt_offset,item.match_offset].find(n=>Number.isInteger(n)&&n>=0)??0;
+    btn.onclick=()=>run(()=>readDoc(item,start,true));view.append(btn);
   }
   if(!data.items.length)view.append(node('p','No records match this search.','hint'));
   $('prev-results').disabled=!listState.prior.length;$('more-results').disabled=data.next_offset==null;
@@ -406,7 +407,8 @@ async function readDoc(item,offset,fresh=false){
   readState.offset=offset;readState.next=data.next_offset;
   $('reader').hidden=false;$('read-title').textContent=data.title;
   $('read-text').textContent=data.text;
-  $('read-message').textContent=data.next_offset==null?(offset===0?'Complete text':'Final page'):'Page '+(readState.prior.length+1);
+  $('read-message').textContent=offset===0&&data.next_offset==null?'Complete text':('Characters '+(offset+1).toLocaleString()+'–'+(data.next_offset??data.total).toLocaleString()+' of '+data.total.toLocaleString());
+  $('from-start').hidden=offset===0;
   $('read-file').href=apiURL('library-file',{id:item.id,original:0});
   $('read-original').hidden=!(data.has_original||item.has_original);
   if(!$('read-original').hidden)$('read-original').href=apiURL('library-file',{id:item.id,original:1});
@@ -463,6 +465,7 @@ function setup(){
   $('route').onchange=()=>{$('search').value='';run(()=>libraryList(true));};
   on('more-results',async()=>{if(listState.next==null)return;listState.prior.push(listState.offset);await libraryList(false,listState.next);});
   on('prev-results',async()=>{if(listState.prior.length)await libraryList(false,listState.prior.pop());});
+  on('from-start',async()=>{if(readState&&readState.offset>0)await readDoc(readState.item,0,true);});
   on('next-page',async()=>{if(readState?.next==null)return;readState.prior.push(readState.offset);await readDoc(readState.item,readState.next);});
   on('prev-page',async()=>{if(readState?.prior.length)await readDoc(readState.item,readState.prior.pop());});
   syncShelf();

@@ -6,6 +6,8 @@ Before this part: https://raw.githubusercontent.com/jasonelias144-svg/open-world
 After this part: nothing; this is the last part.
 Made by docs/parts.py from the file. To change it, change the file.
 ------------------------------------------------------------------------
+  while(bars.length<4)bars.push([]);
+  const beats=b=>b.reduce((n,s)=>n+parseTone(s).beats,0);
   const token=(rest?'R':$('pitch').value+$('octave').value)+'/'+$('duration').value+$('dot').value;
   if(!parseTone(token))throw Error('Choose a pitch between C3 and C6.');
   if(beats(bars[focusBar])+parseTone(token).beats>4)throw Error('That note does not fit. Choose a shorter duration or select a different bar.');
@@ -41,7 +43,8 @@ async function libraryList(reset=false,offset=0){
   const view=$('results');view.replaceChildren();
   for(const item of data.items){
     const btn=node('button');btn.type='button';btn.append(node('span',item.title));if(item.snippet)btn.append(node('small',item.snippet));
-    btn.onclick=()=>run(()=>readDoc(item,0,true));view.append(btn);
+    const start=[item.excerpt_offset,item.match_offset].find(n=>Number.isInteger(n)&&n>=0)??0;
+    btn.onclick=()=>run(()=>readDoc(item,start,true));view.append(btn);
   }
   if(!data.items.length)view.append(node('p','No records match this search.','hint'));
   $('prev-results').disabled=!listState.prior.length;$('more-results').disabled=data.next_offset==null;
@@ -52,7 +55,8 @@ async function readDoc(item,offset,fresh=false){
   readState.offset=offset;readState.next=data.next_offset;
   $('reader').hidden=false;$('read-title').textContent=data.title;
   $('read-text').textContent=data.text;
-  $('read-message').textContent=data.next_offset==null?(offset===0?'Complete text':'Final page'):'Page '+(readState.prior.length+1);
+  $('read-message').textContent=offset===0&&data.next_offset==null?'Complete text':('Characters '+(offset+1).toLocaleString()+'–'+(data.next_offset??data.total).toLocaleString()+' of '+data.total.toLocaleString());
+  $('from-start').hidden=offset===0;
   $('read-file').href=apiURL('library-file',{id:item.id,original:0});
   $('read-original').hidden=!(data.has_original||item.has_original);
   if(!$('read-original').hidden)$('read-original').href=apiURL('library-file',{id:item.id,original:1});
@@ -109,6 +113,7 @@ function setup(){
   $('route').onchange=()=>{$('search').value='';run(()=>libraryList(true));};
   on('more-results',async()=>{if(listState.next==null)return;listState.prior.push(listState.offset);await libraryList(false,listState.next);});
   on('prev-results',async()=>{if(listState.prior.length)await libraryList(false,listState.prior.pop());});
+  on('from-start',async()=>{if(readState&&readState.offset>0)await readDoc(readState.item,0,true);});
   on('next-page',async()=>{if(readState?.next==null)return;readState.prior.push(readState.offset);await readDoc(readState.item,readState.next);});
   on('prev-page',async()=>{if(readState?.prior.length)await readDoc(readState.item,readState.prior.pop());});
   syncShelf();

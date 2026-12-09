@@ -23,7 +23,8 @@ def media_type(name):
 def view_page(result):
     return {'items': [dict(id=r['id'], title=r['title'],
                            snippet=r.get('excerpt') or r.get('remark') or r.get('phase_title',''),
-                           has_original=r.get('has_original',False))
+                           has_original=r.get('has_original',False),
+                           excerpt_offset=r.get('excerpt_offset'),match_offset=r.get('match_offset'))
                       for r in result['items']], 'next_offset':result['next'], 'total':result['total']}
 
 

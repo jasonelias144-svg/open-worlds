@@ -131,7 +131,7 @@ input[type=search]{appearance:none}a{color:#285940}
 <div class="actions"><button class="primary" id="find">Find records</button></div></form>
 <div id="results" class="list"></div><div class="paging"><button id="prev-results" type="button">Previous results</button><button id="more-results" type="button">Next results</button></div></div></details></aside>
 <article class="panel" aria-label="Library reader"><p class="room-name">Project history channel</p><h2 id="read-title">Library reader</h2><p id="read-message" class="hint">Choose a record to read it here.</p><div id="reader" hidden><div class="document-text" id="read-text"></div>
-<div class="actions"><button id="prev-page" type="button">Previous page</button><button id="next-page" type="button">Next page</button><a id="read-file" class="download" download>Download full text</a><a id="read-original" class="download" download hidden>Download original</a></div></div></article>
+<div class="actions"><button id="from-start" type="button" hidden>Read from beginning</button><button id="prev-page" type="button">Previous page</button><button id="next-page" type="button">Next page</button><a id="read-file" class="download" download>Download full text</a><a id="read-original" class="download" download hidden>Download original</a></div></div></article>
 </section>
 </main>
 <script>
@@ -366,8 +366,6 @@ function renderBars(){
 function insertTone(rest){
   if(writing)return;
   const bars=barParts();if(bars.length>4||bars.some(b=>b.some(t=>!parseTone(t))))throw Error('Correct the note notation before using the staff controls.');
-  while(bars.length<4)bars.push([]);
-  const beats=b=>b.reduce((n,s)=>n+parseTone(s).beats,0);
 
 ------------------------------------------------------------------------
 The next part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/world/composition/desk.html/02.txt
