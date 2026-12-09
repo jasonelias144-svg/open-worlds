@@ -1,0 +1,50 @@
+{
+  "haydn-emperor": [
+    {
+      "label": "Movement II, violin I \u00b7 score page 7",
+      "anchor": "% Movement II. Poco adagio cantabile. Part: Violin I."
+    },
+    {
+      "label": "Movement II, cello \u00b7 score page 7",
+      "anchor": "% Movement II. Poco adagio cantabile. Part: Cello."
+    },
+    {
+      "label": "Movement III, first violin \u00b7 score page 10",
+      "anchor": "% Movement III. Menuetto. Part: Violin I."
+    }
+  ],
+  "goetschius-form": [
+    {
+      "label": "Chapter III \u00b7 the melodic figure",
+      "anchor": "THE MELODIC FIGURE.--"
+    },
+    {
+      "label": "Chapter III \u00b7 figure into motive",
+      "anchor": "THE MELODIC MOTIVE OR PHRASE-MEMBER.--"
+    },
+    {
+      "label": "Chapter VI \u00b7 irregular phrases",
+      "anchor": "CHAPTER VI.  IRREGULAR PHRASES."
+    }
+  ],
+  "wharton-fiction": [
+    {
+      "label": "Chapter II \u00b7 telling a short story",
+      "anchor": "\nTELLING A SHORT STORY\r\n"
+    },
+    {
+      "label": "Choosing an angle of vision",
+      "anchor": "means the choice of a manner and of an angle of vision"
+    }
+  ],
+  "stockton-lady-tiger": [
+    {
+      "label": "The opening paragraph",
+      "anchor": "In the very olden time"
+    },
+    {
+      "label": "The choice at the door",
+      "anchor": "went to the door on the right, and opened it."
+    }
+  ]
+}

@@ -277,5 +277,32 @@ https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/docs/resear
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/docs/research/jcs_compare.py
 ```
 
+**Keys, schemas and test vectors**, the project's public keys, the records' schemas, and the vectors code in any language checks itself against (22):
+
+```text
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/keys/README.md
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/keys/key-list.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/schemas/chemistry-made-v1.schema.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/schemas/records-v1.schema.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/README.md
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/acts.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/digests.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/formats/council-v1.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/formats/eddsa-jcs-2022.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/formats/hpke-base-v1.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/formats/persons-v1.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/formats/records-v1.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/formats/sealed-records-v1.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/log-apart.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/plant-world.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/redaction.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/ur-chunks.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/ur-garden-head.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/ur-garden-hosted.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/ur-garden-log.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/ur-person.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/world-log.json
+```
+
 
 > The next part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/docs/COLLABORATING.md/every-file-by-its-full-link-01.md

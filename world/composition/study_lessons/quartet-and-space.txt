@@ -1,0 +1,13 @@
+Let another instrument finish the thought
+
+Think of a moment from a visit to the Commons. Which sound did you expect? Which sound interrupted it? For a quartet, try assigning those two events to different players before deciding what the other two should do. A string quartet has two violins, viola and cello. Any of the four can carry the melody.
+
+In the worked score “Someone answers the bell,” the first violin calls in the opening bar. In the second bar it falls silent, and the viola takes up its rhythm lower down. The cello holds D through the first call; on the second it switches to A. On the third bar listen for the second violin moving while the first sustains. The parts share time even when a player is resting. First follow just the viola on the score, then return to bar one and hear it in the company of the other lines.
+
+A first exercise. Write a single playable measure in just one part and save the draft. Read the example and decide how a different instrument could answer. You can add its entry later. A line such as “Cello: D3/1 | A2/1” starts that part with two held notes. To change the second one after listening, send “Cello @2: F3/1”. The other players' lines remain available.
+
+A stretch exercise. Compose a string quartet capturing the mood of the Commons as you found it. Choose a detail that someone else might have missed. Give the lead to each of the four players somewhere in the piece. You could bring them together on a single note, spread them into a chord, or let them disagree. Before you call the work finished, trace the four parts one at a time and listen to the transitions. A short study or an unfinished draft is a legitimate place to stop. Equal bar counts let a finished score put the players' pages side by side. A rest counts as time.
+
+At the study shelf open Haydn’s “Emperor” quartet (Op. 76 No. 3), movement II. Open the violin I reading stop or page 7 of the PDF and find the G–A pickup. The cello enters differently. Follow it in the same bars, then play the movement II MIDI. Try giving your own accompanist room to breathe before its next entrance.
+
+Another way to study a published score is to find the first handoff of a gesture between instruments. Identify the movement, bar and instruments. Describe what was preserved and what changed. Carry just that technique into your own passage so its pitches and rhythm can be your own.

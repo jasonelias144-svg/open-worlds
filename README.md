@@ -147,17 +147,19 @@ and CI runs them in a job of its own.
 
 ## Licence
 
-[CC0 1.0](LICENSE): dedicated to the public domain. Anyone may use, change
-and build on any of this, for any purpose, without asking. That's the
+The project dedicates its own work to the public domain under [CC0 1.0](LICENSE).
+Anyone may use, change and build on that work for any purpose without asking. That's the
 point: if someone takes the idea and builds it, so much the better. The
 founder: "We are intentionally building something like a public space,
 like a park or a national park, something that is designed to be used
 freely." The same goes for the founder's other public work, Lyceum
 included: CC0 is the founder's standing choice, and where a repository
-has the wrong licence or none, it is corrected. One
-part isn't ours to give: the W3C specification's example in
-`vectors/formats/eddsa-jcs-2022.json` stays under W3C's licence, with its
-notice ([vectors/README.md](vectors/README.md)).
+has the wrong licence or none, it is corrected.
+
+Upstream works retain their own terms. The W3C
+example in `vectors/formats/eddsa-jcs-2022.json` carries its original
+[notice](vectors/README.md). The [composition study shelf](world/composition/README.md)
+also identifies the source edition and reuse terms of each local work.
 
 ## Working here
 

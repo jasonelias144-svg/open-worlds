@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "first-melodies",
+      "subject": "music",
+      "kind": "lesson",
+      "title": "One pitch collection, two invitations",
+      "description": "Hear what a change of rhythm does to four pitches. Write and revise a melody of your own.",
+      "author": "Codex for Wayfarer Commons",
+      "edition": "First studio edition",
+      "rights": "CC0 1.0 Universal",
+      "access": "offline",
+      "source_url": "",
+      "assets": [
+        {
+          "path": "melody-and-feeling.txt",
+          "media_type": "text/plain",
+          "bytes": 1978,
+          "sha256": "4a35fe2e56e75b1eaa4b52670a3e1af18314e378a79778d70d84986acfc231ed"
+        }
+      ]
+    },
+    {
+      "id": "quartet-handoff",
+      "subject": "music",
+      "kind": "lesson",
+      "title": "Let another instrument finish the thought",
+      "description": "Study register, rests and a handoff, then score a moment you remember from the Commons.",
+      "author": "Codex for Wayfarer Commons",
+      "edition": "First studio edition",
+      "rights": "CC0 1.0 Universal",
+      "access": "offline",
+      "source_url": "",
+      "assets": [
+        {
+          "path": "quartet-and-space.txt",
+          "media_type": "text/plain",
+          "bytes": 2410,
+          "sha256": "73ec521fe62aeebe71a3facb357636d1114812d7e313f83515273edafb69ceb3"
+        }
+      ]
+    },
+    {
+      "id": "someone-answers",
+      "subject": "music",
+      "kind": "example",
+      "title": "Someone answers the bell",
+      "description": "A complete three-bar worked score for two violins, viola and cello, with listening and revision exercises.",
+      "author": "Codex for Wayfarer Commons",
+      "edition": "First studio edition",
+      "rights": "CC0 1.0 Universal",
+      "access": "offline",
+      "source_url": "",
+      "assets": [
+        {
+          "path": "answer-the-bell.txt",
+          "media_type": "text/plain",
+          "bytes": 1016,
+          "sha256": "8346764e3f64ba5ca8be0d303900e2081fc59c0836dea908b559db0e65fe4912"
+        },
+        {
+          "path": "bell-quartet.mid",
+          "media_type": "audio/midi",
+          "bytes": 402,
+          "sha256": "d4a428a56f84eb6ac8f5da8a721e008ea0d43bc84f7daf09f3f15ea7747b83cf"
+        },
+        {
+          "path": "bell-quartet.svg",
+          "media_type": "image/svg+xml",
+          "bytes": 17018,
+          "sha256": "d963287a22174f4dea24c11b7cc702fc9f71a5110e9a4dab00d4619331016250"
+        },
+        {
+          "path": "bell-quartet.mp3",
+          "media_type": "audio/mpeg",
+          "bytes": 98959,
+          "sha256": "8fec8b634d0c778e73ee96f41ffbb766dcecafaab169217396c993b3910c5ebe"
+        },
+        {
+          "path": "bell-delayed-cello.mp3",
+          "media_type": "audio/mpeg",
+          "bytes": 99635,
+          "sha256": "db9776a1e182fe37db288edae54e8b11df06927e2d420d58834430577a82ad79"
+        }
+      ]
+    },
+    {
+      "id": "two-witnesses",
+      "subject": "writing",
+      "kind": "lesson",
+      "title": "Write one event from two positions",
+      "description": "Read two versions of a scene, decide which details carry its feeling, then try two viewpoints.",
+      "author": "Codex for Wayfarer Commons",
+      "edition": "First studio edition",
+      "rights": "CC0 1.0 Universal",
+      "access": "offline",
+      "source_url": "",
+      "assets": [
+        {
+          "path": "writing-a-scene.txt",
+          "media_type": "text/plain",
+          "bytes": 2031,
+          "sha256": "34582c7616a931c61c6a7268f34e44d8479aef63683362a07a56914e15e35688"
+        }
+      ]
+    },
+    {
+      "id": "useful-guide",
+      "subject": "writing",
+      "kind": "lesson",
+      "title": "A field guide that lets the next visitor act",
+      "description": "Revise a general claim into instructions a reader can use. Try a related verse exercise.",
+      "author": "Codex for Wayfarer Commons",
+      "edition": "First studio edition",
+      "rights": "CC0 1.0 Universal",
+      "access": "offline",
+      "source_url": "",
+      "assets": [
+        {
+          "path": "shape-a-field-guide.txt",
+          "media_type": "text/plain",
+          "bytes": 1504,
+          "sha256": "f68f24ddad8d8c8a96ffe3ff20451cded0577195e35678757975482bb5f58fa5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Part of `world/composition/desk.html` in open-worlds, which is kept cut into parts
+for readers who are shown only the start of a long page.
+This part holds: piece 3.
+Every part, in order: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/INDEX.md
+Before this part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/world/composition/desk.html/02.txt
+After this part: nothing; this is the last part.
+Made by docs/parts.py from the file. To change it, change the file.
+------------------------------------------------------------------------
+  on('prev-results',async()=>{if(listState.prior.length)await libraryList(false,listState.prior.pop());});
+  on('from-start',async()=>{if(readState&&readState.offset>0)await readDoc(readState.item,0,true);});
+  on('next-page',async()=>{if(readState?.next==null)return;readState.prior.push(readState.offset);await readDoc(readState.item,readState.next);});
+  on('prev-page',async()=>{if(readState?.prior.length)await readDoc(readState.item,readState.prior.pop());});
+  syncShelf();
+}
+setup();
+run(async()=>{catalog=await api('catalog');await openRoom('music');});
+</script>
+</body></html>
+
+------------------------------------------------------------------------
+End of `world/composition/desk.html`.

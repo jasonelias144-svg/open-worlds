@@ -9,7 +9,7 @@ need links through this method.").
 
 COLLABORATING.md lists the files a reader works from: every page,
 all the code, the tests and the vectors. This page lists the rest,
-1083 files of record, best sent when a question needs them.
+1093 files of record, best sent when a question needs them.
 
 Written by `python3 docs/files.py`;
 `tests/test_collaborating_links.py` fails if a file is added, moved
@@ -1085,6 +1085,25 @@ In `library`, 3 files, 832 KB in all, the largest 433 KB: works given to the pro
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/library/008-SBO-CGPT-GROK-CLDE-Shared_Benefit_Optimization.txt
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/library/009-13-CGPT-Peace_and_the_Strategist.txt
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/library/README.md
+```
+
+## The composition study shelf
+
+In `world/composition/study_materials/assets`, 10 files, 3.1 MB in all, the largest 1.9 MB: complete local works for the composition desk; each edition keeps its source notice and can be opened independently.
+
+**`world/composition/study_materials/assets`** (10 files, 3.1 MB):
+
+```text
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/goetschius-music-form.epub
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/goetschius-music-form.txt
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/haydn-op76-no3-1.mid
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/haydn-op76-no3-2.mid
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/haydn-op76-no3-3.mid
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/haydn-op76-no3-4.mid
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/haydn-op76-no3-notation.ly
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/haydn-op76-no3-score.pdf
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/stockton-lady-tiger.txt
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/assets/wharton-writing-fiction.txt
 ```
 
 ## What ChatGPT delivered for the guide

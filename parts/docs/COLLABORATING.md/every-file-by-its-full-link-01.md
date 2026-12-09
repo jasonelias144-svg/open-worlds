@@ -6,33 +6,6 @@
 > After this part: nothing; this is the last part.
 > Made by docs/parts.py from the file. To change it, change the file.
 
-**Keys, schemas and test vectors**, the project's public keys, the records' schemas, and the vectors code in any language checks itself against (22):
-
-```text
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/keys/README.md
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/keys/key-list.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/schemas/chemistry-made-v1.schema.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/schemas/records-v1.schema.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/README.md
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/acts.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/digests.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/formats/council-v1.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/formats/eddsa-jcs-2022.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/formats/hpke-base-v1.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/formats/persons-v1.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/formats/records-v1.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/formats/sealed-records-v1.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/log-apart.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/plant-world.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/redaction.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/ur-chunks.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/ur-garden-head.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/ur-garden-hosted.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/ur-garden-log.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/ur-person.json
-https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/vectors/world-log.json
-```
-
 **The sketches**, where your earlier work is kept, where it meets the course, and the tools that take your code out of each record (11):
 
 ```text
@@ -103,13 +76,27 @@ https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/compo
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_export.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_library.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_music.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_study.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_worlds.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/composition_writing.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/desk.html
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/make_demo_shelf.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_lessons/answer-the-bell.txt
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_lessons/bell-delayed-cello.mp3
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_lessons/bell-quartet.mid
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_lessons/bell-quartet.mp3
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_lessons/bell-quartet.svg
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_lessons/manifest.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_lessons/melody-and-feeling.txt
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_lessons/quartet-and-space.txt
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_lessons/reading_stops.json
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_lessons/shape-a-field-guide.txt
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_lessons/writing-a-scene.txt
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/study_materials/manifest.json
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/test_composition_library.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/test_music.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/test_studio.py
+https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/test_study.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/test_writing.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/composition/verify_history_library.py
 https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/world/core.py

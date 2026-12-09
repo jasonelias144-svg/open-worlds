@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "haydn-emperor",
+      "subject": "music",
+      "title": "String Quartet in C major, Op. 76 No. 3 (“Emperor”)",
+      "author": "Joseph Haydn",
+      "edition": "Four movements, composed 1796–97. Mutopia 2015/10/16-385, typeset by Maurizio Tomasi from Kalmus.",
+      "description": "Follow two violins, viola and cello through all four movements. Compare the theme and variations in the slow movement (score page 7) with its symbolic parts and MIDI. The notation guide identifies the pickup and first full bar.",
+      "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=385",
+      "rights": "Mutopia marks this specific typesetting as Public Domain. The PDF and MIDI are unaltered. Open Worlds joined the LilyPond source files and added navigation comments and a checked example.",
+      "access": "offline",
+      "assets": [
+        {
+          "title": "Complete text score · LilyPond, all four parts",
+          "path": "assets/haydn-op76-no3-notation.ly",
+          "media_type": "text/plain",
+          "bytes": 70961,
+          "sha256": "f4848eb9145beae6e71d1f1d9fafb019ef94f5159a1a6e622f3569d41e351be4"
+        },
+        {
+          "title": "Full score · PDF, 14 pages",
+          "path": "assets/haydn-op76-no3-score.pdf",
+          "media_type": "application/pdf",
+          "bytes": 633672,
+          "sha256": "ec4e7c69a8c8aa6bfc11bb5400e2992430ed6a8e1244b52bb428eb789f0c8bc4"
+        },
+        {
+          "title": "I · Allegro",
+          "path": "assets/haydn-op76-no3-1.mid",
+          "media_type": "audio/midi",
+          "bytes": 33123,
+          "sha256": "7d1eb95654ee37bb8c2d80b19e00caef72ac0e667a6946f7fdf50f5fdc3cc932"
+        },
+        {
+          "title": "II · Poco adagio cantabile",
+          "path": "assets/haydn-op76-no3-2.mid",
+          "media_type": "audio/midi",
+          "bytes": 16588,
+          "sha256": "289f67299f465aede2f0729e0f861bf4ef039801bc138b45947c9b92f5f75fdc"
+        },
+        {
+          "title": "III · Menuetto",
+          "path": "assets/haydn-op76-no3-3.mid",
+          "media_type": "audio/midi",
+          "bytes": 6729,
+          "sha256": "7dc2e9e4ba2aa0335df6df66a07d2e2c8315a1d09af6e2954c2e5f8577375456"
+        },
+        {
+          "title": "IV · Finale",
+          "path": "assets/haydn-op76-no3-4.mid",
+          "media_type": "audio/midi",
+          "bytes": 25858,
+          "sha256": "2e20f84ac1eac148a1ff87ce8fffa1cfec2a15af852a7ff60762651d63704119"
+        }
+      ],
+      "links": [
+        {
+          "title": "Mutopia rights guide",
+          "url": "https://www.mutopiaproject.org/legal.html"
+        }
+      ],
+      "kind": "score"
+    },
+    {
+      "id": "goetschius-form",
+      "subject": "music",
+      "title": "Lessons in Music Form",
+      "author": "Percy Goetschius",
+      "edition": "Boston, Oliver Ditson Company, 1904. English. Project Gutenberg eBook 19354.",
+      "description": "Trace a figure into a phrase, a cadence, a period and eventually a rondo or sonata. The nineteen chapters include analysis assignments. The illustrated EPUB includes the staff examples referenced by the plain text.",
+      "source_url": "https://www.gutenberg.org/ebooks/19354",
+      "rights": "Project Gutenberg catalogs this work as public domain in the United States. The complete supplied Project Gutenberg edition and license are retained.",
+      "access": "offline",
+      "assets": [
+        {
+          "title": "Complete book · plain text",
+          "path": "assets/goetschius-music-form.txt",
+          "media_type": "text/plain",
+          "bytes": 250352,
+          "sha256": "18c96e024e142fd11464598af97e49fd8bbe00cfa04caa5b212815a35b4a14b3"
+        },
+        {
+          "title": "Complete illustrated book · EPUB",
+          "path": "assets/goetschius-music-form.epub",
+          "media_type": "application/epub+zip",
+          "bytes": 1973152,
+          "sha256": "041a336e771dfe089ccce023ef6696f3777ebe627f33e7c506e58bade53865bc"
+        }
+      ],
+      "links": [
+        {
+          "title": "Project Gutenberg permissions",
+          "url": "https://www.gutenberg.org/policy/permission.html"
+        }
+      ],
+      "kind": "book"
+    },
+    {
+      "id": "wharton-fiction",
+      "subject": "writing",
+      "title": "The Writing of Fiction",
+      "author": "Edith Wharton",
+      "edition": "New York, Charles Scribner’s Sons, 1925. English. Project Gutenberg eBook 72446.",
+      "description": "Read Wharton on the difference between a short story and a novel, and on how character and situation constrain one another. Chapters include “Telling a Short Story” and “Constructing a Novel.”",
+      "source_url": "https://www.gutenberg.org/ebooks/72446",
+      "rights": "Project Gutenberg catalogs this work as public domain in the United States. The complete supplied Project Gutenberg edition and license are retained.",
+      "access": "offline",
+      "assets": [
+        {
+          "title": "Complete book · plain text",
+          "path": "assets/wharton-writing-fiction.txt",
+          "media_type": "text/plain",
+          "bytes": 189403,
+          "sha256": "3f6ac6084010b3770445f240dcecb20619e540f51cd6e4520a2459f74de44102"
+        }
+      ],
+      "links": [
+        {
+          "title": "Project Gutenberg permissions",
+          "url": "https://www.gutenberg.org/policy/permission.html"
+        }
+      ],
+      "kind": "book"
+    },
+    {
+      "id": "stockton-lady-tiger",
+      "subject": "writing",
+      "title": "The Lady, or the Tiger?",
+      "author": "Frank R. Stockton",
+      "edition": "Short story, 1882. English. Project Gutenberg eBook 396.",
+      "description": "A complete short story for studying how a narrator gives readers enough evidence to argue for either outcome. Compare its final question with the information available at the beginning.",
+      "source_url": "https://www.gutenberg.org/ebooks/396",
+      "rights": "Project Gutenberg catalogs this work as public domain in the United States. The complete supplied Project Gutenberg edition and license are retained.",
+      "access": "offline",
+      "assets": [
+        {
+          "title": "Complete story · plain text",
+          "path": "assets/stockton-lady-tiger.txt",
+          "media_type": "text/plain",
+          "bytes": 35146,
+          "sha256": "1a84538761d909b5d996a3e65fc94936fcaae0c4ece17c7ac2942e8e0c8bc570"
+        }
+      ],
+      "links": [
+        {
+          "title": "Project Gutenberg permissions",
+          "url": "https://www.gutenberg.org/policy/permission.html"
+        }
+      ],
+      "kind": "book"
+    },
+    {
+      "id": "piston-harmony",
+      "subject": "music",
+      "title": "Harmony",
+      "author": "Walter Piston",
+      "edition": "Fifth edition, revised and expanded by Mark DeVoto. W. W. Norton, 1987. English. ISBN 9780393954807.",
+      "description": "A reference for tonal harmony and four-part writing. The library catalog gives chapter titles, edition information and a call number.",
+      "source_url": "https://catalog.slcpl.org/search/title.aspx?cn=83976&pos=1",
+      "rights": "Catalog or publisher reference only. The shelf supplies bibliographic information and carries no copy of this edition.",
+      "access": "link",
+      "assets": [],
+      "links": [
+        {
+          "title": "University library catalog",
+          "url": "https://catalog.mercyhurst.edu/cgi-bin/koha/opac-detail.pl?biblionumber=128359"
+        }
+      ],
+      "kind": "reference"
+    },
+    {
+      "id": "piston-counterpoint",
+      "subject": "music",
+      "title": "Counterpoint",
+      "author": "Walter Piston",
+      "edition": "New York, W. W. Norton, 1947. English.",
+      "description": "A library reference for studying how independent melodic lines work together.",
+      "source_url": "https://search.worldcat.org/title/399711",
+      "rights": "Catalog or publisher reference only. The shelf supplies bibliographic information and carries no copy of this edition.",
+      "access": "link",
+      "assets": [],
+      "links": [],
+      "kind": "reference"
+    },
+    {
+      "id": "piston-orchestration",
+      "subject": "music",
+      "title": "Orchestration",
+      "author": "Walter Piston",
+      "edition": "W. W. Norton. English. ISBN 9780393097405.",
+      "description": "A publisher reference for instrumental ranges, playing techniques and the choice of instrumental combinations.",
+      "source_url": "https://wwnorton.com/books/9780393097405",
+      "rights": "Catalog or publisher reference only. The shelf supplies bibliographic information and carries no copy of this edition.",
+      "access": "link",
+      "assets": [],
+      "links": [],
+      "kind": "reference"
+    },
+    {
+      "id": "schoenberg-fundamentals",
+      "subject": "music",
+      "title": "Fundamentals of Musical Composition",
+      "author": "Arnold Schoenberg",
+      "edition": "Faber paperback, 1999. English. ISBN 9780571196586.",
+      "description": "A composition reference on motives, musical phrases and larger structures. The publisher identifies the available printed edition.",
+      "source_url": "https://www.faber.co.uk/product/9780571196586-fundamentals-of-musical-composition/",
+      "rights": "Catalog or publisher reference only. The shelf supplies bibliographic information and carries no copy of this edition.",
+      "access": "link",
+      "assets": [],
+      "links": [],
+      "kind": "reference"
+    },
+    {
+      "id": "schoenberg-harmony",
+      "subject": "music",
+      "title": "Theory of Harmony",
+      "author": "Arnold Schoenberg",
+      "edition": "English translation by Roy E. Carter, foreword by Walter Frisch. University of California Press, 2010. ISBN 9780520266087.",
+      "description": "The publisher page identifies the English centennial edition. The separate free score-library link opens a scan of the German third edition of Harmonielehre, published in Vienna in 1922.",
+      "source_url": "https://www.ucpress.edu/books/theory-of-harmony/paper",
+      "rights": "Catalog or publisher reference only. The shelf supplies bibliographic information and carries no copy of this edition.",
+      "access": "link",
+      "assets": [],
+      "links": [
+        {
+          "title": "Harmonielehre · complete German third edition (1922), external scan",
+          "url": "https://imslp.org/wiki/Harmonielehre_(Schoenberg,_Arnold)"
+        }
+      ],
+      "kind": "reference"
+    }
+  ]
+}
