@@ -261,10 +261,13 @@ class TheRepository(unittest.TestCase):
         self.assertEqual(listed, [t for t in built if t != PARTS.INDEX])
         self.assertEqual(len(listed), len(set(listed)))
 
-    def test_the_pages_a_reader_starts_from_are_cut(self):
+    def test_reader_entry_pages_are_cut_when_they_exceed_the_window(self):
         cut_files = {p for p, _ in PARTS.long_files(TRACKED)[0]}
         for path in ("STATUS.md", "docs/COLLABORATING.md", "docs/TOPICS.md"):
-            self.assertIn(path, cut_files)
+            with self.subTest(path=path):
+                self.assertIn(path, PARTS.working(TRACKED))
+                size = os.path.getsize(os.path.join(ROOT, path))
+                self.assertEqual(path in cut_files, size > PARTS.LIMIT)
 
 
 if __name__ == "__main__":
