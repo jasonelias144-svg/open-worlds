@@ -28,6 +28,15 @@ jobs:
           OPEN_WORLDS_REQUIRE_ARCHIVE_COMMITS: "1"
       - name: Composition files, exercises and library
         run: python3 -m unittest discover -s world/composition -p 'test_*.py' -v
+      - name: Verify archived Wayfarer Commons files
+        run: |
+          python3 wayfarer/verify_archive.py
+          python3 wayfarer/runs/neuromod-admin-100-01/verify.py
+      - name: Register a world and replay its visits
+        if: matrix.python-version == '3.12'
+        run: |
+          python3 -m pip install numpy==2.3.5
+          python3 -IB wayfarer/integration/smoke.py
       - run: python3 -m experiments.corridor --quick
       - run: python3 -m multiverse.collaboration
   rdkit-crosscheck:

@@ -8,6 +8,8 @@ Every pull request merged after #129, newest first, one line each.
 The lines for #144 to #146 were missed when they merged, and are
 added with #147's.
 
+- 2026-12-12 UTC. [Wayfarer Commons](../wayfarer/README.md) now has a source guide, a tested room integration example, and an archive of extended-run evidence.
+
 - 2026-12-09 UTC. The music desk adds mood studies and a four-part portrait of Wayfarer Commons. A study shelf supports both music and writing. [Exercises and study materials](../world/composition/README.md).
 
 - 2026-12-09 UTC. Three [composition desks](../world/composition/README.md) save scores, documents and checked Python modules. Channel 1 pages through admitted project history.

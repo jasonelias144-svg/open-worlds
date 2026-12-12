@@ -142,6 +142,24 @@
    "sha256": "1923dd119d81d8c54d5329b4bdfcd9f489b20e70036258d638d64601364fdd14"
   },
   {
+   "path": "archive/COLLABORATING/2026-11-26.md",
+   "kind": "archive",
+   "title": "docs/COLLABORATING.md, 2026-11-26",
+   "source": "docs/COLLABORATING.md",
+   "date": "2026-11-26",
+   "sections": [
+    {
+     "name": "Messages from the technical lead",
+     "entries": 8
+    }
+   ],
+   "moved": "2026-12-12",
+   "commit": "39da54bb7b9bebd6239ee38ec7672de1af54e344",
+   "bytes": 3226,
+   "lines": 42,
+   "sha256": "3936646fc6a8409de6ffc4da0c6c6608ecdd99e79a08282eef7c90498f524c4c"
+  },
+  {
    "path": "archive/STATUS/2026-11-12.md",
    "kind": "archive",
    "title": "STATUS.md, 2026-11-12",
@@ -410,6 +428,28 @@
    "bytes": 1459,
    "lines": 30,
    "sha256": "ed33126390da893596d6a044d0a6d9a20fba0e8399976d962ff516c9701edc2d"
+  },
+  {
+   "path": "archive/STATUS/2026-11-26.md",
+   "kind": "archive",
+   "title": "STATUS.md, 2026-11-26",
+   "source": "STATUS.md",
+   "date": "2026-11-26",
+   "sections": [
+    {
+     "name": "Decided",
+     "entries": 11
+    },
+    {
+     "name": "Log",
+     "entries": 8
+    }
+   ],
+   "moved": "2026-12-12",
+   "commit": "39da54bb7b9bebd6239ee38ec7672de1af54e344",
+   "bytes": 6794,
+   "lines": 54,
+   "sha256": "c85edf32c5b95e70c8505ddf5ce28a292484fd200b59802577eadeff1c9538f1"
   }
  ]
 }

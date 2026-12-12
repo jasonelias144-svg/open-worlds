@@ -241,7 +241,8 @@ For anyone new, person or AI. Short, and complete on its own.
 
 - **VII.1 A map of the repository.** Every folder, what it holds, and
   every file's full link. *Sources:* `docs/FILES.md`, `docs/files.py`.
-- **VII.2 The Python core.** *Sources:* `multiverse/`, `world/`,
+- **VII.2 The Python core.** Wayfarer’s native office and the runnable room
+  example are in `wayfarer/`. *Sources:* `multiverse/`, `world/`,
   `formats/`, `chem/`, `minds/`, `requirements.txt`.
 - **VII.3 The Rust workspace.** *Sources:* `rust/README.md`, its
   crates.

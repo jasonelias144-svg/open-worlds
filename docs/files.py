@@ -51,6 +51,9 @@ KINDS = [
     ("world/composition/study_materials/assets/", "The composition study shelf",
      "complete local works for the composition desk; each edition keeps its "
      "source notice and can be opened independently"),
+    ("wayfarer/", "Wayfarer Commons",
+     "the runnable world example, native and hosted source, edition wiring, "
+     "and extended-run records"),
     ("guide/deliveries/", "What ChatGPT delivered for the guide",
      "each delivery's handoff and review notes, with the size and hash "
      "of every file it came with; the chapters themselves are in "

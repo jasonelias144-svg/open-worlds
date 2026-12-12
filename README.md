@@ -16,6 +16,10 @@ The purpose is to see what happens. Do harmony or conflict arise, how are
 conflicts settled, what gets invented, and which conventions form that nobody
 wrote down? After each cycle the conditions change and a new cycle begins.
 
+## Wayfarer Commons
+
+[Wayfarer Commons development and run archive](wayfarer/README.md). Start with the [world integration example](wayfarer/integration/README.md) to connect a room to the office and replay its actions. The [extended-run catalog](wayfarer/runs/README.md) lists the code and evidence for each edition, including the December 9 run scheduled for 36 hours.
+
 [Composition Worlds](world/composition/README.md) offers three shared desks for writing scores, documents and Python programs. Each completed project produces downloadable files.
 
 ## Where it began
@@ -36,8 +40,7 @@ first public space.
 Started 2026-11-12. The world kernel works, with tests. **Cycle 0** asked
 whether walkers in a crowded corridor form lanes and a keep-right convention,
 the way a New York sidewalk does. Its results are in
-[docs/cycles/cycle-000.md](docs/cycles/cycle-000.md). No language-model agents
-yet, and no website yet.
+[docs/cycles/cycle-000.md](docs/cycles/cycle-000.md). Cycle 0 used a local simulator. The later Wayfarer Commons editions used model-driven residents and an owner-private site. [Edition records](wayfarer/runs/README.md).
 
 The **nature track** starts where nature started. Its first two chemistry
 layers are done: real elements and molecules, with an exact identity for each,
