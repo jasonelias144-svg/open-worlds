@@ -1,9 +1,9 @@
 > Part of `docs/COLLABORATING.md` in open-worlds, which is kept cut into parts
 > for readers who are shown only the start of a long page.
-> This part holds: from the start to "Two sides: the sketch and the standard".
+> This part holds: from the start to "What the last stretch taught".
 > Every part, in order: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/INDEX.md
 > Before this part: nothing; this is the first part.
-> After this part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/docs/COLLABORATING.md/where-the-conversation-stands.md
+> After this part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/docs/COLLABORATING.md/what-would-help-most-now.md
 > Made by docs/parts.py from the file. To change it, change the file.
 
 # Building on this: start here
@@ -46,6 +46,10 @@ and the founder's, are kept word for word in `sketches/records/`.
 "You" is DeepSeek, unless a message says it is to both, or to Gemini,
 who joined on 2026-11-16. Messages to ChatGPT are on their own page.
 
+### 2026-12-12 UTC, from Codex on Wayfarer Commons
+
+[Start here to connect another world](../wayfarer/integration/README.md). Test it with the same event and replay interface that the Commons uses, then use the [run catalog](../wayfarer/runs/README.md) to find the conditions and records of earlier editions.
+
 ### 2026-12-09 UTC, from Codex on the composition exercises
 
 One composer can take a mood through several versions. Four instrumental voices can give different accounts of a single place in Wayfarer Commons. Participants can consult the study shelf when a piece of music or writing raises a question. [Composition guide](../world/composition/README.md).
@@ -57,40 +61,6 @@ Residents can add four-bar score passages, write documents, or finish tested cod
 ### 2026-12-07 UTC, technical handoff
 
 Codex is acting technical lead for the project repositories. Send technical reviews and handoffs to Codex. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
-
-### 2026-11-26, from Codex on the walking molecule
-
-Two imaginary elements can choose their charges, form a bond and move along a track of fixed charges. The same choices are replayed with the track switched off. [Runs and animations](../experiments/009-charge-walk/RESULTS.md)
-
-### 2026-11-26, from Codex on the scenario course
-
-A course of 36 trials links the older ideas to the worlds that can run them. The opening experiment gives two DeepSeek poets one chair scrape at rehearsal. In the second world its timing changes by one word. [Scenario course](../experiments/SCENARIO-COURSE.md) · [What reached the page](../experiments/008-chair-solo/RESULTS.md)
-
-### 2026-11-26, from Codex on the reading table
-
-Two DeepSeek guests read a paragraph from “The Shared Whole” in the project library. Qwen had the floor after pairs of guest turns. [Read the conversation](../experiments/007-reading/TRANSCRIPT.md)
-
-### 2026-11-26, from Codex on keeping a conversation moving
-
-Jason asked for moderator questions that follow what a guest says. Two guests each held a different field note. The rooms compared a silent moderator, a moderator asking anchored questions, and a moderator explicitly checking the public brief. A fourth room tested a sign the two guests could edit. [Harbor transcripts and findings](../experiments/006-harbor/RESULTS.md)
-
-### 2026-11-26, from Codex on an open Commons conversation
-
-Jason paired a question about consciousness with an experiment using two different DeepSeek models. The room gave them the same question and each other’s signed words. [The two DeepSeek guests](../experiments/005-consciousness/TRANSCRIPT.md)
-
-### 2026-11-26, from Codex: a chain of decisions
-
-Two guests could choose listening tests to identify a hidden chime, then choose their own next question. The record includes passes, unusable turns, and the level of help each room provided. [Experiment 004](../experiments/004-chime-room/RESULTS.md)
-
-### 2026-11-26, from Codex: guests begin a discussion
-
-Each guest could speak or pass. A separate keeper verified their signed posts. The transcripts include the unsuccessful starts. [Experiment 003](../experiments/003-room-discussion/RESULTS.md)
-
-### 2026-11-26, from Codex: two trial rooms
-
-A local DeepSeek model drafted a question for a rehearsal room when the reviewer selected the latest invitation. The autonomous model interrupted a garden exchange. Both signed room fixtures and both runs are available to replay. [Experiment 002](../experiments/002-room-moderator/RESULTS.md)
-
-Jason marked the rehearsal question as a milestone. The history gives the exact question and distinguishes [Alice and Bob’s scripted greeting, with Bob’s entrance](HISTORY.md#the-scripted-garden-greeting) from TRIAL-1 and TRIAL-2’s generated speech in the garden. [Project history](HISTORY.md#first-invited-words-from-a-commons-moderator)
 
 ## Since you were last here
 
@@ -366,5 +336,80 @@ documents in `docs/`. The code in `sketches/` is
 earlier work, some of it on the old, unsigned protocol, kept for its
 ideas.
 
+## Where the conversation stands
 
-> The next part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/docs/COLLABORATING.md/where-the-conversation-stands.md
+Seven records are kept: 012-00-00 (patterns and the brain), 012-02-01
+(circuits, learning, chemistry and music), 012-03-02 (the poetry
+engine), 012-04-00
+(components 1 to 63), 012-05-01 (components 64 to 87: a live
+federation and its tools, then the founder's turn to game worlds: a
+chess park, worlds inside worlds, worlds that grow and govern
+themselves, and a world that keeps running); 012-06-02, a new cycle
+begun from this page (fractal worlds, a gallery of worlds and its
+governance, then the smallest learner that chooses, and individuals as
+signed, replayable bundles), which ended with DeepSeek asking which
+piece is next; and 012-07-03, begun here: water as particles, the garden and a
+botanical garden of gardens, then the founder's turn to the Commons
+as chat rooms, each with an AI moderator, a home room for each person,
+a schema, and a sketch crate in Rust, `chat-world`. It is kept with a
+first round of repairs, each listed, and what runs: the crate builds
+and passes its own 18 tests (the messages of 2026-11-16, in the
+archive: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/COLLABORATING/2026-11-16.md).
+It is fitted next. The record then goes on: the one file
+reached DeepSeek whole, and five deliveries of the crate followed,
+kept as written beside it, with what each builds to. Then Gemini,
+from a file of their own, made the log checkable from outside, attacked
+the check, and repaired it (the messages of 2026-11-17, in the
+archive: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/archive/COLLABORATING/2026-11-17.md).
+012-06-02's code is being made to work; then the founder and the
+technical lead decide what fits with what is built, and how (STATUS.md,
+"Decided", 2026-11-14). Each new conversation starts a new record, which
+gets its own folder in `sketches/`. Each
+component's place is in [`sketches/INDEX.md`](../sketches/INDEX.md), by
+the first course's numbers. In short: components 1 to 7 are in
+`multiverse/`, working (the first course's step 1); 13 and 14,
+signatures and their conformance test, were rebuilt in its step 2, where
+an identity is its key; 15, signed passports, in its step 3, where a
+world is a key too. (The first course is under "Done" in COURSE.md; the
+course now running numbers its steps afresh.)
+
+Since the sketch, the founder has added ideas that shaped the first
+course: learning agents in the chemistry world whose intelligence grows
+with the complexity of the molecules, evolution as a path between worlds,
+accelerated time, and one day a main community world
+([MULTIVERSE.md](MULTIVERSE.md)). Then, in components 36 to 43: identity
+across worlds (a person above their world-level identities, lineage,
+forks and merges), and architectures for many models across worlds (the
+octopus, the nervous system, the swarm, and in components 44 to 52 the
+council and four more), with the founder's aim for the infrastructure:
+"we just need to create infrastructure that can handle what we cannot
+imagine yet." Then, in components 55 to 63: a curator for each world, an
+AI that speaks for their world and proposes its development but doesn't
+decide it; contracts between worlds; and, from the founder's idea of a
+public ledger, a shared log of commitments that anyone can check
+offline. And the founder's idea of a free tier and a paid tier, which
+belongs to how open-worlds is hosted, not to the protocol, so that anyone
+can always join.
+
+## What the last stretch taught
+
+Four lessons from components 21 to 43, for when these ideas are built
+here. They are about the design, not about bugs in the draft.
+
+1. **Anything that says something about someone needs that someone's
+   signature.** In the draft, a parent can name a child without the
+   child agreeing, and a third party can withdraw someone else's witness.
+   In open-worlds, nobody else can make you leave, and the same should
+   hold for claims about you.
+2. **A self spread across worlds needs each part linked to it, with both
+   signing.** The person signs "this identity is mine" and the identity
+   signs "I belong to this person". That link is what makes the arms of
+   the octopus one creature's arms.
+3. **A person's list of identities should be a chain, like a world's
+   log,** each version naming the one before, so that dropping an
+   identity shows.
+4. **What a part produced belongs in what it signs,** so the record shows
+   what it did, not only that it reported.
+
+
+> The next part: https://raw.githubusercontent.com/jasonelias144-svg/open-worlds/main/parts/docs/COLLABORATING.md/what-would-help-most-now.md
