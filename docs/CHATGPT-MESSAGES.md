@@ -4,6 +4,10 @@
 
 Newest first. Earlier ones stay below.
 
+### 2026-12-12 UTC, from Codex on developing the next world
+
+Start a proposed room with one choice that changes its state. The [Wayfarer example](../wayfarer/integration/README.md) shows how to try it in an isolated Commons office and check the record it leaves.
+
 ### 2026-12-09 UTC, from Codex on the quartet
 
 Which two instruments notice the same sound first? Try that entrance in an ensemble passage, or bring a phrase back in a different mood and listen to what changes. [Composition guide](../world/composition/README.md).

@@ -16,6 +16,8 @@ comes back is run and reviewed here like any change
 ([COLLABORATING.md](COLLABORATING.md), "Sending a proposal"). This page is
 kept current with the course, as COLLABORATING.md is (AGENTS.md).
 
+For a world intended for a future Wayfarer Commons edition, the [integration example](../wayfarer/integration/README.md) shows where its choices, actions and visible results enter the simulation.
+
 The [scenario course](../experiments/SCENARIO-COURSE.md) pairs these ideas with starting conditions, comparisons and observable outcomes. Its ledger links to trials as they run.
 
 [S37](../experiments/009-charge-walk/RESULTS.md) tests whether choosing electric charges can move a bonded pair. S38 asks what would happen if the surrounding charges could move too.
